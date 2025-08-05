@@ -1,0 +1,2981 @@
+<!DOCTYPE html>
+<html lang="es" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">Arcane Tecnologías - Servicios de Fibra Óptica en Valencia</title>
+<meta name="description" id="page-description" content="Servicios premium de reparación y mantenimiento de fibra óptica, instalación de cámaras de seguridad y equipos tecnológicos en Valencia.">
+<meta name="keywords" content="fibra óptica Valencia, reparación fibra, instalación cámaras, servicios tecnológicos, mantenimiento fibra óptica, técnicos Valencia">
+<meta name="author" content="Arcane Tecnologías">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arcanetecnologias.com/">
+<meta property="og:title" content="Arcane Tecnologías - Servicios de Fibra Óptica en Valencia">
+<meta property="og:description" content="Servicios premium de reparación y mantenimiento de fibra óptica en Valencia.">
+<meta property="og:image" content="public/images/arcane-logo-hero.png">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://arcanetecnologias.com/">
+<meta property="twitter:title" content="Arcane Tecnologías - Servicios de Fibra Óptica en Valencia">
+<meta property="twitter:description" content="Servicios premium de reparación y mantenimiento de fibra óptica en Valencia.">
+<meta property="twitter:image" content="public/images/arcane-logo-hero.png">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="public/images/arcane-mini-logo.png">
+<link rel="apple-touch-icon" href="public/images/arcane-mini-logo.png">
+
+<!-- Preload critical resources -->
+<link rel="preload" href="public/images/arcane-logo-hero.png" as="image">
+<link rel="preload" href="public/images/arcane-mini-logo.png" as="image">
+
+<style>
+  /* Reset y base */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8fafc;
+    overflow-x: hidden;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header - Color exacto de la imagen */
+  header {
+    background: #fefbf3;
+    color: #1f2937;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* Logo con colores exactos */
+  .logo {
+    width: 50px;
+    height: 50px;
+    background: #1e40af;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+    border: 2px solid #fbbf24;
+  }
+
+  .logo img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+  }
+
+  .company-info h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #1f2937;
+  }
+
+  .company-info p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    color: #6b7280;
+  }
+
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: #374151;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+
+  nav a:hover {
+    color: #1f2937;
+    transform: translateY(-1px);
+  }
+
+  /* Language Selector - Colores exactos */
+  .language-selector {
+    position: relative;
+    z-index: 1000;
+  }
+
+  .language-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: white;
+    color: #1e40af;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 140px;
+    justify-content: space-between;
+  }
+
+  .language-tab:hover {
+    background: #f8fafc;
+    transform: translateY(-2px);
+  }
+
+  .language-tab.open {
+    border-radius: 10px 10px 0 0;
+    background: white;
+    color: #1e40af;
+  }
+
+  .current-language {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .current-flag {
+    font-size: 18px;
+  }
+
+  .current-name {
+    font-size: 14px;
+  }
+
+  .chevron {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.3s ease;
+    color: #1e40af;
+  }
+
+  .language-tab.open .chevron {
+    transform: rotate(180deg);
+  }
+
+  .language-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e5e7eb;
+    border-top: none;
+    min-width: 320px;
+    max-height: 500px;
+    overflow-y: auto;
+    display: none;
+  }
+
+  .language-dropdown.show {
+    display: block;
+    animation: slideDown 0.3s ease-out;
+  }
+
+  .language-dropdown-header {
+    padding: 16px;
+    background: #f8fafc;
+    border-bottom: 1px solid #e5e7eb;
+    font-weight: 600;
+    color: #374151;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .language-section {
+    padding: 8px 0;
+    border-bottom: 1px solid #f3f4f6;
+  }
+
+  .language-section:last-child {
+    border-bottom: none;
+  }
+
+  .language-section-title {
+    padding: 8px 16px 4px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #f9fafb;
+  }
+
+  .language-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .language-option:hover {
+    background: #f1f5f9;
+  }
+
+  .language-option.active {
+    background: #eff6ff;
+    color: #2563eb;
+    font-weight: 600;
+  }
+
+  .language-option .flag {
+    font-size: 20px;
+    width: 28px;
+    text-align: center;
+  }
+
+  .language-option .name {
+    flex: 1;
+    font-weight: 500;
+  }
+
+  .language-option .code {
+    font-size: 10px;
+    padding: 3px 6px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    color: #6b7280;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+  .language-option.active .code {
+    background: #dbeafe;
+    color: #2563eb;
+  }
+
+  /* WhatsApp Button - Color exacto */
+  .whatsapp-btn {
+    background: #25D366 !important;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+  }
+
+  .whatsapp-btn:hover {
+    background: #128C7E !important;
+    transform: translateY(-2px);
+  }
+
+  /* Hero Section - Colores exactos */
+  .hero {
+    background: #e2e8f0;
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: radial-gradient(circle, rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+    background-size: 30px 30px;
+    opacity: 0.5;
+  }
+
+  .hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-text {
+    max-width: 600px;
+  }
+
+  /* Badge - Colores exactos de la imagen */
+  .hero-badge {
+    display: inline-block;
+    background: #fbbf24;
+    color: #92400e;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+  }
+
+  /* Título - Color exacto */
+  .hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #1f2937;
+  }
+
+  /* Descripción - Color exacto */
+  .hero p {
+    font-size: 1.2rem;
+    color: #64748b;
+    margin-bottom: 30px;
+    line-height: 1.7;
+  }
+
+  .location-info {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .location-icon {
+    background: #dbeafe;
+    padding: 12px;
+    border-radius: 12px;
+    color: #2563eb;
+    flex-shrink: 0;
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .btn-primary {
+    background: #2563eb;
+    color: white;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.5);
+  }
+
+  .btn-secondary {
+    background: #25D366;
+    color: white;
+    border: 2px solid #25D366;
+  }
+
+  .btn-secondary:hover {
+    background: #128C7E;
+    border-color: #128C7E;
+    transform: translateY(-3px);
+  }
+
+  .hero-image {
+    position: relative;
+  }
+
+  /* Container del logo - Color exacto */
+  .hero-image-container {
+    background: #1f2937;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    position: relative;
+    overflow: hidden;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-image-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(251, 191, 36, 0.1), transparent);
+    transform: rotate(45deg);
+    animation: shimmer 3s infinite;
+  }
+
+  .hero-logo {
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    position: relative;
+    z-index: 2;
+  }
+
+  .stats-card {
+    position: absolute;
+    bottom: -30px;
+    left: -30px;
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 3;
+  }
+
+  /* Badges de certificación - Colores exactos */
+  .certification-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    z-index: 3;
+  }
+
+  .cert-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .cert-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .cert-icon-blue {
+    color: #2563eb;
+  }
+
+  .cert-icon-orange {
+    color: #f59e0b;
+  }
+
+  .cert-text {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #1f2937;
+  }
+
+  /* Services Section */
+  .services {
+    padding: 100px 0;
+    background: white;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 80px;
+  }
+
+  .section-badge {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #1f2937;
+  }
+
+  .section-description {
+    font-size: 1.2rem;
+    color: #64748b;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+  }
+
+  .service-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #f1f5f9;
+  }
+
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  }
+
+  .service-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    color: #2563eb;
+    font-size: 1.8rem;
+  }
+
+  .service-card h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1f2937;
+  }
+
+  .service-card p {
+    color: #64748b;
+    line-height: 1.6;
+  }
+
+  /* Gallery Section */
+  .gallery {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+
+  .gallery-item {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    background: white;
+  }
+
+  .gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  }
+
+  .gallery-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item:hover .gallery-image {
+    transform: scale(1.1);
+  }
+
+  .gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: white;
+    padding: 30px 25px 25px;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item:hover .gallery-overlay {
+    transform: translateY(0);
+  }
+
+  .gallery-overlay h4 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .gallery-overlay p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+  }
+
+  /* Contact Section */
+  .contact {
+    padding: 100px 0;
+    background: white;
+  }
+
+  .contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  .contact-form {
+    background: #f8fafc;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  .form-group {
+    margin-bottom: 25px;
+  }
+
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #374151;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    background: white;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .contact-info {
+    padding: 40px;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding: 25px;
+    background: #f8fafc;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+  }
+
+  .contact-item:hover {
+    background: #eff6ff;
+    transform: translateX(10px);
+  }
+
+  .contact-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .contact-icon.phone { background: linear-gradient(135deg, #10b981, #059669); }
+  .contact-icon.whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); }
+  .contact-icon.email { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+  .contact-icon.schedule { background: linear-gradient(135deg, #f59e0b, #d97706); }
+
+  /* Footer */
+  footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+  }
+
+  /* Floating Buttons - Colores exactos */
+  .floating-buttons {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+  }
+
+  .floating-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+  }
+
+  .floating-btn:hover {
+    transform: scale(1.1);
+  }
+
+  .floating-btn.whatsapp {
+    background: #25D366;
+  }
+
+  .floating-btn.phone {
+    background: #2563eb;
+  }
+
+  /* Loading Spinner */
+  .loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+
+  /* Animations */
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes shimmer {
+    0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+  }
+
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .hero h1 {
+      font-size: 3rem;
+    }
+    
+    .section-title {
+      font-size: 2.5rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .header-content {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    nav ul {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .hero-content {
+      grid-template-columns: 1fr;
+      gap: 40px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+    }
+
+    .contact-content {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    .cta-buttons {
+      justify-content: center;
+    }
+
+    .current-name {
+      display: none;
+    }
+
+    .language-dropdown {
+      min-width: 280px;
+    }
+
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .floating-buttons {
+      bottom: 15px;
+      right: 15px;
+    }
+
+    .floating-btn {
+      width: 50px;
+      height: 50px;
+      font-size: 1.2rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .container {
+      padding: 0 15px;
+    }
+
+    .hero {
+      padding: 60px 0;
+    }
+
+    .services, .gallery, .contact {
+      padding: 60px 0;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      font-size: 0.9rem;
+    }
+  }
+
+  /* Custom scrollbar */
+  .language-dropdown::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .language-dropdown::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 4px;
+  }
+
+  .language-dropdown::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+  }
+
+  .language-dropdown::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+
+  /* Accessibility */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  /* Print styles */
+  @media print {
+    .language-selector,
+    .cta-buttons,
+    .contact-form,
+    .floating-buttons {
+      display: none;
+    }
+  }
+</style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <div class="container">
+    <div class="header-content">
+      <div class="logo-section">
+        <div class="logo">
+          <img src="public/images/arcane-mini-logo.png" alt="Arcane Tecnologías Logo" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <div class="company-info">
+          <h1 id="header-title">Arcane Tecnologías</h1>
+          <p id="header-subtitle">Servicios de Fibra Óptica</p>
+        </div>
+      </div>
+
+      <nav role="navigation" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio" id="nav-home">Inicio</a></li>
+          <li><a href="#servicios" id="nav-services">Servicios</a></li>
+          <li><a href="#galeria" id="nav-gallery">Galería</a></li>
+          <li><a href="#contacto" id="nav-contact">Contacto</a></li>
+          
+          <!-- Language Selector -->
+          <li class="language-selector">
+            <button class="language-tab" id="languageTab" onclick="toggleLanguageDropdown()" aria-label="Selector de idioma" aria-expanded="false">
+              <div class="current-language">
+                <span class="current-flag" id="currentFlag" aria-hidden="true">🇪🇸</span>
+                <span class="current-name" id="currentName">Español</span>
+              </div>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6,9 12,15 18,9"></polyline>
+              </svg>
+            </button>
+            
+            <div class="language-dropdown" id="languageDropdown" role="menu" aria-label="Lista de idiomas">
+              <div class="language-dropdown-header">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="m2 12c0-5.5 2.5-10 7.5-10s7.5 4.5 7.5 10-2.5 10-7.5 10-7.5-4.5-7.5-10z"></path>
+                </svg>
+                <span id="select-language-text">Seleccionar Idioma</span>
+              </div>
+              
+              <!-- Idiomas Principales -->
+              <div class="language-section">
+                <div class="language-section-title">Idiomas Principales</div>
+                <button class="language-option active" onclick="selectLanguage('es', '🇪🇸', 'Español')" data-lang="es" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇪🇸</span>
+                  <span class="name">Español</span>
+                  <span class="code">ES</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('en', '🇬🇧', 'English')" data-lang="en" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇬🇧</span>
+                  <span class="name">English</span>
+                  <span class="code">EN</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('fr', '🇫🇷', 'Français')" data-lang="fr" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇫🇷</span>
+                  <span class="name">Français</span>
+                  <span class="code">FR</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('de', '🇩🇪', 'Deutsch')" data-lang="de" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇩🇪</span>
+                  <span class="name">Deutsch</span>
+                  <span class="code">DE</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('it', '🇮🇹', 'Italiano')" data-lang="it" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇮🇹</span>
+                  <span class="name">Italiano</span>
+                  <span class="code">IT</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('pt', '🇵🇹', 'Português')" data-lang="pt" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇵🇹</span>
+                  <span class="name">Português</span>
+                  <span class="code">PT</span>
+                </button>
+              </div>
+
+              <!-- Europa del Norte -->
+              <div class="language-section">
+                <div class="language-section-title">Europa del Norte</div>
+                <button class="language-option" onclick="selectLanguage('nl', '🇳🇱', 'Nederlands')" data-lang="nl" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇳🇱</span>
+                  <span class="name">Nederlands</span>
+                  <span class="code">NL</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('sv', '🇸🇪', 'Svenska')" data-lang="sv" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇸🇪</span>
+                  <span class="name">Svenska</span>
+                  <span class="code">SV</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('da', '🇩🇰', 'Dansk')" data-lang="da" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇩🇰</span>
+                  <span class="name">Dansk</span>
+                  <span class="code">DA</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('fi', '🇫🇮', 'Suomi')" data-lang="fi" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇫🇮</span>
+                  <span class="name">Suomi</span>
+                  <span class="code">FI</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('no', '🇳🇴', 'Norsk')" data-lang="no" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇳🇴</span>
+                  <span class="name">Norsk</span>
+                  <span class="code">NO</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('is', '🇮🇸', 'Íslenska')" data-lang="is" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇮🇸</span>
+                  <span class="name">Íslenska</span>
+                  <span class="code">IS</span>
+                </button>
+              </div>
+
+              <!-- Europa del Este -->
+              <div class="language-section">
+                <div class="language-section-title">Europa del Este</div>
+                <button class="language-option" onclick="selectLanguage('pl', '🇵🇱', 'Polski')" data-lang="pl" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇵🇱</span>
+                  <span class="name">Polski</span>
+                  <span class="code">PL</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('cs', '🇨🇿', 'Čeština')" data-lang="cs" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇨🇿</span>
+                  <span class="name">Čeština</span>
+                  <span class="code">CS</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('sk', '🇸🇰', 'Slovenčina')" data-lang="sk" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇸🇰</span>
+                  <span class="name">Slovenčina</span>
+                  <span class="code">SK</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('hu', '🇭🇺', 'Magyar')" data-lang="hu" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇭🇺</span>
+                  <span class="name">Magyar</span>
+                  <span class="code">HU</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('ro', '🇷🇴', 'Română')" data-lang="ro" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇷🇴</span>
+                  <span class="name">Română</span>
+                  <span class="code">RO</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('bg', '🇧🇬', 'Български')" data-lang="bg" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇧🇬</span>
+                  <span class="name">Български</span>
+                  <span class="code">BG</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('hr', '🇭🇷', 'Hrvatski')" data-lang="hr" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇭🇷</span>
+                  <span class="name">Hrvatski</span>
+                  <span class="code">HR</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('sl', '🇸🇮', 'Slovenščina')" data-lang="sl" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇸🇮</span>
+                  <span class="name">Slovenščina</span>
+                  <span class="code">SI</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('rs', '🇷🇸', 'Српски')" data-lang="rs" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇷🇸</span>
+                  <span class="name">Српски</span>
+                  <span class="code">RS</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('mk', '🇲🇰', 'Македонски')" data-lang="mk" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇲🇰</span>
+                  <span class="name">Македонски</span>
+                  <span class="code">MK</span>
+                </button>
+              </div>
+
+              <!-- Estados Bálticos -->
+              <div class="language-section">
+                <div class="language-section-title">Estados Bálticos</div>
+                <button class="language-option" onclick="selectLanguage('et', '🇪🇪', 'Eesti')" data-lang="et" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇪🇪</span>
+                  <span class="name">Eesti</span>
+                  <span class="code">ET</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('lv', '🇱🇻', 'Latviešu')" data-lang="lv" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇱🇻</span>
+                  <span class="name">Latviešu</span>
+                  <span class="code">LV</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('lt', '🇱🇹', 'Lietuvių')" data-lang="lt" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇱🇹</span>
+                  <span class="name">Lietuvių</span>
+                  <span class="code">LT</span>
+                </button>
+              </div>
+
+              <!-- Otros Idiomas UE -->
+              <div class="language-section">
+                <div class="language-section-title">Otros Idiomas UE</div>
+                <button class="language-option" onclick="selectLanguage('el', '🇬🇷', 'Ελληνικά')" data-lang="el" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇬🇷</span>
+                  <span class="name">Ελληνικά</span>
+                  <span class="code">EL</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('mt', '🇲🇹', 'Malti')" data-lang="mt" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇲🇹</span>
+                  <span class="name">Malti</span>
+                  <span class="code">MT</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('ga', '🇮🇪', 'Gaeilge')" data-lang="ga" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇮🇪</span>
+                  <span class="name">Gaeilge</span>
+                  <span class="code">GA</span>
+                </button>
+              </div>
+
+              <!-- Idiomas Regionales -->
+              <div class="language-section">
+                <div class="language-section-title">Idiomas Regionales</div>
+                <button class="language-option" onclick="selectLanguage('cy', '🏴󠁧󠁢󠁷󠁬󠁳󠁿', 'Cymraeg')" data-lang="cy" role="menuitem">
+                  <span class="flag" aria-hidden="true">🏴󠁧󠁢󠁷󠁬󠁳󠁿</span>
+                  <span class="name">Cymraeg</span>
+                  <span class="code">CY</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('eu', '🏴󠁥󠁳󠁰󠁶󠁿', 'Euskera')" data-lang="eu" role="menuitem">
+                  <span class="flag" aria-hidden="true">🏴󠁥󠁳󠁰󠁶󠁿</span>
+                  <span class="name">Euskera</span>
+                  <span class="code">EU</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('ca', '🏴󠁥󠁳󠁣󠁴󠁿', 'Català')" data-lang="ca" role="menuitem">
+                  <span class="flag" aria-hidden="true">🏴󠁥󠁳󠁣󠁴󠁿</span>
+                  <span class="name">Català</span>
+                  <span class="code">CA</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('gl', '🏴󠁥󠁳󠁧󠁡󠁿', 'Galego')" data-lang="gl" role="menuitem">
+                  <span class="flag" aria-hidden="true">🏴󠁥󠁳󠁧󠁡󠁿</span>
+                  <span class="name">Galego</span>
+                  <span class="code">GL</span>
+                </button>
+              </div>
+
+              <!-- Idiomas Adicionales -->
+              <div class="language-section">
+                <div class="language-section-title">Idiomas Adicionales</div>
+                <button class="language-option" onclick="selectLanguage('ru', '🇷🇺', 'Русский')" data-lang="ru" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇷🇺</span>
+                  <span class="name">Русский</span>
+                  <span class="code">RU</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('uk', '🇺🇦', 'Українська')" data-lang="uk" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇺🇦</span>
+                  <span class="name">Українська</span>
+                  <span class="code">UK</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('tr', '🇹🇷', 'Türkçe')" data-lang="tr" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇹🇷</span>
+                  <span class="name">Türkçe</span>
+                  <span class="code">TR</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('ar', '🇸🇦', 'العربية')" data-lang="ar" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇸🇦</span>
+                  <span class="name">العربية</span>
+                  <span class="code">AR</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('zh', '🇨🇳', '中文')" data-lang="zh" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇨🇳</span>
+                  <span class="name">中文</span>
+                  <span class="code">ZH</span>
+                </button>
+                <button class="language-option" onclick="selectLanguage('ja', '🇯🇵', '日本語')" data-lang="ja" role="menuitem">
+                  <span class="flag" aria-hidden="true">🇯🇵</span>
+                  <span class="name">日本語</span>
+                  <span class="code">JA</span>
+                </button>
+              </div>
+            </div>
+          </li>
+
+          <!-- WhatsApp Button -->
+          <li>
+            <a href="https://wa.me/34666217217" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+              <span aria-hidden="true">💬</span> <span id="whatsapp-btn-text">WhatsApp</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section id="inicio" class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge" id="hero-badge">Servicio Premium Exclusivo</div>
+        <h1 id="hero-title">Tecnología de Elite para Clientes</h1>
+        <p id="hero-description">
+          Servicios tecnológicos premium para residencias y empresas. Instalación y mantenimiento especializado con los más altos estándares de calidad.
+        </p>
+        
+        <div class="location-info">
+          <div class="location-icon" aria-hidden="true">📍</div>
+          <div>
+            <h4 id="hero-location">Especialistas en Valencia - Chalets y Comunidades</h4>
+            <p id="hero-location-desc">Experiencia especializada en reparaciones y mantenimiento</p>
+          </div>
+        </div>
+
+        <div class="cta-buttons">
+          <a href="#contacto" class="btn btn-primary" id="hero-cta1">
+            <span aria-hidden="true">📅</span> <span id="hero-cta1-text">Agendar Cita</span>
+          </a>
+          <a href="https://wa.me/34666217217" class="btn btn-secondary" id="hero-cta2" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">💬</span> <span id="hero-cta2-text">Contactar por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-image-container">
+          <img src="public/images/arcane-logo-hero.png" alt="Arcane Tecnologías - Logo Oficial" class="hero-logo" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        
+        <div class="stats-card">
+          <div style="display: flex; align-items: center; gap: 15px;">
+            <div style="background: #dcfce7; padding: 12px; border-radius: 12px; color: #16a34a;" aria-hidden="true">✓</div>
+            <div>
+              <div style="font-weight: 700; font-size: 1.2rem; color: #1f2937;" id="stats-clients">+500 Clientes</div>
+              <div style="color: #64748b; font-size: 0.9rem;" id="stats-satisfied">Satisfechos en Valencia</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="certification-badge">
+          <div class="cert-item">
+            <div class="cert-icon-blue" aria-hidden="true">🛡️</div>
+            <span class="cert-text" id="cert-certified">Certificados</span>
+          </div>
+          <div class="cert-item">
+            <div class="cert-icon-orange" aria-hidden="true">🏆</div>
+            <span class="cert-text" id="cert-premium">Premium</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="servicios" class="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-badge" id="services-badge">Nuestros Servicios</div>
+      <h2 class="section-title" id="services-title">Soluciones Tecnológicas Completas</h2>
+      <p class="section-description" id="services-description">
+        Ofrecemos una amplia gama de servicios técnicos especializados para satisfacer todas tus necesidades de conectividad y tecnología.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon" aria-hidden="true">📶</div>
+        <h3 id="service1-title">Reparación de Fibra Óptica</h3>
+        <p id="service1-desc">Diagnóstico y reparación profesional de problemas en líneas de fibra óptica existentes.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon" aria-hidden="true">🔧</div>
+        <h3 id="service2-title">Mantenimiento de Fibra</h3>
+        <p id="service2-desc">Mantenimiento preventivo y correctivo de instalaciones de fibra óptica.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon" aria-hidden="true">📹</div>
+        <h3 id="service3-title">Instalación de Cámaras</h3>
+        <p id="service3-desc">Sistemas de videovigilancia profesional para seguridad residencial y comercial.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon" aria-hidden="true">⚙️</div>
+        <h3 id="service4-title">Equipos de Video</h3>
+        <p id="service4-desc">Instalación y configuración de equipos de video, decodificadores y sistemas multimedia.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon" aria-hidden="true">🖨️</div>
+        <h3 id="service5-title">Configuración de Impresoras</h3>
+        <p id="service5-desc">Instalación y configuración de impresoras en red para oficinas y hogares.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon" aria-hidden="true">🌐</div>
+        <h3 id="service6-title">Puntos de Red</h3>
+        <p id="service6-desc">Instalación de puntos de red ethernet y configuración de redes locales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="galeria" class="gallery">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-badge" id="gallery-badge">Galería</div>
+      <h2 class="section-title" id="gallery-title">Proyectos en Valencia</h2>
+      <p class="section-description" id="gallery-description">
+        Reparaciones y mantenimientos profesionales realizados por nuestros técnicos especializados en Valencia con los más altos estándares de calidad.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="public/images/fiber-cables-installation.png" alt="Reparación de Fibra" class="gallery-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1MCIgdmlld0JveD0iMCAwIDQwMCAyNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZjFmNWY5Ii8+CjxjaXJjbGUgY3g9IjIwMCIgY3k9IjEyNSIgcj0iNDAiIGZpbGw9IiNkYmVhZmUiLz4KPHN2ZyB4PSIxODAiIHk9IjEwNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyIj4KPHBhdGggZD0ibTMgOSA5LTcgOS03djMwbC05LTctOS03eiIvPgo8L3N2Zz4KPHR4dB48/svg+'">
+        <div class="gallery-overlay">
+          <h4 id="gallery1-title">Reparación de Fibra</h4>
+          <p id="gallery1-type">Mantenimiento Residencial</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="public/images/technician-phone-call.jpg" alt="Soporte Técnico" class="gallery-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1MCIgdmlld0JveD0iMCAwIDQwMCAyNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZjFmNWY5Ii8+CjxjaXJjbGUgY3g9IjIwMCIgY3k9IjEyNSIgcj0iNDAiIGZpbGw9IiNkY2ZjZTciLz4KPHN2ZyB4PSIxODAiIHk9IjEwNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2YTM0YSIgc3Ryb2tlLXdpZHRoPSIyIj4KPHBhdGggZD0iTTIyIDEyQTEwIDEwIDAgMCAwIDEyIDJWMTJMMjIgMTJaIi8+CjxwYXRoIGQ9Ik0xMiAyQTEwIDEwIDAgMCAwIDIgMTJIMTJWMloiLz4KPC9zdmc+Cjx0eHQgeD0iMjAwIiB5PSIxODAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzY0NzQ4YiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U29wb3J0ZSBUW6NuaWNvPC90eHQ+Cjwvc3ZnPg=='">
+        <div class="gallery-overlay">
+          <h4 id="gallery2-title">Soporte Técnico</h4>
+          <p id="gallery2-type">Atención Especializada</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="public/images/happy-technician-equipment.jpg" alt="Equipos de Medición" class="gallery-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1MCIgdmlld0JveD0iMCAwIDQwMCAyNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZjFmNWY5Ii8+CjxjaXJjbGUgY3g9IjIwMCIgY3k9IjEyNSIgcj0iNDAiIGZpbGw9IiNmZWY5YzMiLz4KPHN2ZyB4PSIxODAiIHk9IjEwNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSIyIj4KPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iMiIgcnk9IjIiLz4KPGNpcmNsZSBjeD0iOSIgY3k9IjkiIHI9IjIiLz4KPHBhdGggZD0ibTIxIDEyLTUtNS01IDV6Ii8+CjwvdHh0Pgo8dHh0IHg9IjIwMCIgeT0iMTgwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM2NDc0OGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVxdWlwb3MgZGUgTWVkaWNpw7NuPC90eHQ+Cjwvc3ZnPg=='">
+        <div class="gallery-overlay">
+          <h4 id="gallery3-title">Equipos de Medición</h4>
+          <p id="gallery3-type">Diagnóstico Profesional</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="public/images/technical-panel-work.png" alt="Panel Técnico" class="gallery-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1MCIgdmlld0JveD0iMCAwIDQwMCAyNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZjFmNWY5Ii8+CjxjaXJjbGUgY3g9IjIwMCIgY3k9IjEyNSIgcj0iNDAiIGZpbGw9IiNlZGY0ZmYiLz4KPHN2ZyB4PSIxODAiIHk9IjEwNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM5OGVjYyIgc3Ryb2tlLXdpZHRoPSIyIj4KPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iMiIgcnk9IjIiLz4KPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIvPgo8cGF0aCBkPSJtMTkgMTktMi0yIi8+CjwvdHh0Pgo8dHh0IHg9IjIwMCIgeT0iMTgwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM2NDc0OGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBhbmVsIFTDqWNuaWNvPC90eHQ+Cjwvc3ZnPg=='">
+        <div class="gallery-overlay">
+          <h4 id="gallery4-title">Panel Técnico</h4>
+          <p id="gallery4-type">Configuración Avanzada</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="public/images/field-technician-measurement.jpg" alt="Trabajo de Campo" class="gallery-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1MCIgdmlld0JveD0iMCAwIDQwMCAyNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZjFmNWY5Ii8+CjxjaXJjbGUgY3g9IjIwMCIgY3k9IjEyNSIgcj0iNDAiIGZpbGw9IiNmM2Y0ZjYiLz4KPHN2ZyB4PSIxODAiIHk9IjEwNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZiNzI4MCIgc3Ryb2tlLXdpZHRoPSIyIj4KPHBhdGggZD0iTTIxIDEwYzAgNy05IDEzLTkgMTNzLTktNi05LTEzYTkgOSAwIDAgMSAxOCAweiIvPgo8Y2lyY2xlIGN4PSIxMiIgY3k9IjEwIiByPSIzIi8+CjwvdHh0Pgo8dHh0IHg9IjIwMCIgeT0iMTgwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM2NDc0OGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRyYWJham8gZGUgQ2FtcG88L3R4dD4KPC9zdmc+'">
+        <div class="gallery-overlay">
+          <h4 id="gallery5-title">Trabajo de Campo</h4>
+          <p id="gallery5-type">Reparación Exterior</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="public/images/corporate-technician.jpg" alt="Soporte Corporativo" class="gallery-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1MCIgdmlld0JveD0iMCAwIDQwMCAyNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZjFmNWY5Ii8+CjxjaXJjbGUgY3g9IjIwMCIgY3k9IjEyNSIgcj0iNDAiIGZpbGw9IiNlZGY0ZmYiLz4KPHN2ZyB4PSIxODAiIHk9IjEwNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM5OGVjYyIgc3Ryb2tlLXdpZHRoPSIyIj4KPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iMiIgcnk9IjIiLz4KPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIvPgo8cGF0aCBkPSJtMTkgMTktMi0yIi8+CjwvdHh0Pgo8dHh0IHg9IjIwMCIgeT0iMTgwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM2NDc0OGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNvcG9ydGUgQ29ycG9yYXRpdm88L3R4dD4KPC9zdmc+'">
+        <div class="gallery-overlay">
+          <h4 id="gallery6-title">Soporte Corporativo</h4>
+          <p id="gallery6-type">Servicios Empresariales</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contacto" class="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-badge" id="contact-section-badge">Contacto y Citas</div>
+      <h2 class="section-title" id="contact-section-title">Agenda tu Servicio</h2>
+      <p class="section-description" id="contact-section-description">
+        Selecciona el servicio que necesitas, elige fecha y horario disponible, y nos pondremos en contacto contigo inmediatamente por WhatsApp.
+      </p>
+    </div>
+
+    <div class="contact-content">
+      <div class="contact-form">
+        <h3 style="margin-bottom: 30px; color: #1f2937; font-size: 1.5rem;" id="form-title">Solicitar Servicio Premium</h3>
+        <form onsubmit="handleFormSubmit(event)" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name" id="form-name-label">Nombre Completo *</label>
+              <input type="text" id="name" name="name" required aria-describedby="name-error">
+              <div id="name-error" class="error-message" style="display: none; color: #dc2626; font-size: 0.875rem; margin-top: 0.25rem;"></div>
+            </div>
+            <div class="form-group">
+              <label for="phone" id="form-phone-label">Teléfono *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+34 666 123 456" aria-describedby="phone-error">
+              <div id="phone-error" class="error-message" style="display: none; color: #dc2626; font-size: 0.875rem; margin-top: 0.25rem;"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email" id="form-email-label">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="tu@email.com" aria-describedby="email-error">
+            <div id="email-error" class="error-message" style="display: none; color: #dc2626; font-size: 0.875rem; margin-top: 0.25rem;"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="service" id="form-service-label">Servicio Requerido *</label>
+            <select id="service" name="service" required aria-describedby="service-error">
+              <option value="" id="form-service-placeholder">Selecciona un servicio</option>
+              <option value="fibra-reparacion" id="form-service-1">Reparación de Fibra Óptica</option>
+              <option value="fibra-mantenimiento" id="form-service-2">Mantenimiento de Fibra</option>
+              <option value="camaras" id="form-service-3">Instalación de Cámaras</option>
+              <option value="equipos-video" id="form-service-4">Equipos de Video</option>
+              <option value="impresoras" id="form-service-5">Configuración de Impresoras</option>
+              <option value="puntos-red" id="form-service-6">Puntos de Red</option>
+              <option value="ampliacion" id="form-service-7">Ampliación de Línea</option>
+              <option value="reubicacion" id="form-service-8">Reubicación de Equipos</option>
+              <option value="otro" id="form-service-9">Otro</option>
+            </select>
+            <div id="service-error" class="error-message" style="display: none; color: #dc2626; font-size: 0.875rem; margin-top: 0.25rem;"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date" id="form-date-label">Fecha Preferida</label>
+              <input type="date" id="date" name="date" min="">
+            </div>
+            <div class="form-group">
+              <label for="time" id="form-time-label">Horario Preferido</label>
+              <input type="text" id="time" name="time" placeholder="Ej: 12:00 - 13:30">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message" id="form-message-label">Mensaje Adicional</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe tu necesidad o cualquier detalle importante..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 18px;" id="submit-btn">
+            <span aria-hidden="true">💬</span> <span id="submit-btn-text">Enviar Solicitud</span>
+          </button>
+
+          <p style="font-size: 0.8rem; color: #64748b; text-align: center; margin-top: 15px;" id="form-disclaimer">
+            * Campos obligatorios. Tu información será enviada por email y WhatsApp.
+          </p>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon whatsapp" aria-hidden="true">💬</div>
+          <div>
+            <h4 id="contact-whatsapp">WhatsApp VIP</h4>
+            <p><a href="https://wa.me/34666217217" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">+34 666 217 217</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon email" aria-hidden="true">📧</div>
+          <div>
+            <h4 id="contact-email">Email Corporativo</h4>
+            <p><a href="mailto:arcanetecnologias@outlook.es" style="color: inherit; text-decoration: none;">arcanetecnologias@outlook.es</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon schedule" aria-hidden="true">⏰</div>
+          <div>
+            <h4 id="contact-schedule">Horario Premium</h4>
+            <p id="contact-hours">Lun - Sáb: 12:00 PM - 6:00 PM</p>
+            <p style="font-size: 0.9rem; color: #64748b;" id="contact-exclusive">Servicio exclusivo por cita</p>
+          </div>
+        </div>
+
+        <div style="background: linear-gradient(135deg, #1f2937, #111827); color: white; padding: 30px; border-radius: 16px; margin-top: 30px;">
+          <h4 style="margin-bottom: 15px;" id="vip-title">Únete a Nuestros Clientes VIP</h4>
+          <p style="margin-bottom: 20px; opacity: 0.9;" id="vip-description">Más de 500 clientes premium en Valencia confían en nuestros servicios exclusivos.</p>
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: center;">
+            <div>
+              <div style="font-size: 1.8rem; font-weight: 700; color: #fbbf24; margin-bottom: 5px;">500+</div>
+              <div style="font-size: 0.8rem; opacity: 0.8;" id="vip-clients">Clientes Premium</div>
+            </div>
+            <div>
+              <div style="font-size: 1.8rem; font-weight: 700; color: #10b981; margin-bottom: 5px;">100%</div>
+              <div style="font-size: 0.8rem; opacity: 0.8;" id="vip-satisfaction">Satisfacción</div>
+            </div>
+            <div>
+              <div style="font-size: 1.8rem; font-weight: 700; color: #3b82f6; margin-bottom: 5px;">24/7</div>
+              <div style="font-size: 0.8rem; opacity: 0.8;" id="vip-support">Soporte</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p id="footer-copyright">&copy; 2024 Arcane Tecnologías. Todos los derechos reservados.</p>
+    <p style="margin-top: 10px; font-size: 0.9rem; opacity: 0.8;" id="footer-info">
+      <span id="footer-services">Servicios premium de fibra óptica en Valencia</span> | 
+      <a href="tel:+34666217217" style="color: inherit;">+34 666 217 217</a> | 
+      <a href="mailto:arcanetecnologias@outlook.es" style="color: inherit;">arcanetecnologias@outlook.es</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<div class="floating-buttons">
+  <a href="https://wa.me/34666217217" class="floating-btn whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    💬
+  </a>
+  <a href="tel:+34666217217" class="floating-btn phone" aria-label="Teléfono">
+    📞
+  </a>
+</div>
+
+<!-- Success/Error Messages -->
+<div id="notification" style="position: fixed; top: 20px; right: 20px; z-index: 9999; display: none; padding: 16px 24px; border-radius: 8px; color: white; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.15); max-width: 400px;">
+  <div id="notification-content"></div>
+</div>
+
+<script>
+  // Sistema de traducciones COMPLETO para TODA la página
+  const translations = {
+    // Meta y título
+    "page.title": {
+      es: "Arcane Tecnologías - Servicios de Fibra Óptica en Valencia",
+      en: "Arcane Technologies - Fiber Optic Services in Valencia",
+      ru: "Аркейн Технологии - Услуги оптоволокна в Валенсии",
+      de: "Arcane Technologien - Glasfaser-Dienstleistungen in Valencia",
+      uk: "Аркейн Технології - Послуги оптоволокна у Валенсії",
+      it: "Arcane Tecnologie - Servizi Fibra Ottica a Valencia",
+      zh: "奥术科技 - 瓦伦西亚光纤服务",
+      fr: "Arcane Technologies - Services en Fibre Optique à Valencia",
+      pt: "Arcane Tecnologias - Serviços de Fibra Óptica em Valencia",
+      nl: "Arcane Technologieën - Glasvezel Diensten in Valencia",
+      sv: "Arcane Teknik - Fiberoptiska Tjänster i Valencia",
+      da: "Arcane Teknologi - Fiberoptiske Tjenester i Valencia",
+      fi: "Arcane Teknologia - Valokuitupalvelut Valenciassa",
+      no: "Arcane Teknologi - Fiberoptiske Tjenester i Valencia",
+      is: "Arcane Tækni - Ljósleiðaraþjónusta í Valencia",
+      pl: "Arcane Technologie - Usługi Światłowodowe w Walencji",
+      cs: "Arcane Technologie - Optické služby ve Valencii",
+      sk: "Arcane Technológie - Optické služby vo Valencii",
+      hu: "Arcane Technológiák - Optikai szálak szolgáltatásai Valenciában",
+      ro: "Arcane Tehnologii - Servicii de Fibră Optică în Valencia",
+      bg: "Аркейн Технологии - Услуги за оптични влакна във Валенсия",
+      hr: "Arcane Tehnologije - Usluge optičkih vlakana u Valenciji",
+      sl: "Arcane Tehnologije - Storitve optičnih vlaken v Valenciji",
+      rs: "Аркејн Технологије - Услуге оптичких влакана у Валенсији",
+      mk: "Аркејн Технологии - Услуги за оптички влакна во Валенсија",
+      et: "Arcane Tehnoloogiad - Optilise kiudude teenused Valencias",
+      lv: "Arcane Tehnoloģijas - Optisko šķiedru pakalpojumi Valensijā",
+      lt: "Arcane Technologijos - Optinio pluošto paslaugos Valensijoje",
+      el: "Arcane Τεχνολογίες - Υπηρεσίες Οπτικών Ινών στη Βαλένθια",
+      mt: "Arcane Teknoloġiji - Servizzi tal-Fibra Ottika f'Valencia",
+      ga: "Arcane Teicneolaíochtaí - Seirbhísí Snáthaide Optúla i Valencia",
+      cy: "Arcane Technolegau - Gwasanaethau Ffibr Optig yn Valencia",
+      eu: "Arcane Teknologiak - Fibra optikoko zerbitzuak Valentzian",
+      ca: "Arcane Tecnologies - Serveis de Fibra Òptica a València",
+      gl: "Arcane Tecnoloxías - Servizos de Fibra Óptica en Valencia",
+      tr: "Arcane Teknolojileri - Valencia'da Fiber Optik Hizmetleri",
+      ar: "تقنيات أركين - خدمات الألياف البصرية في فالنسيا",
+      ja: "アルケイン・テクノロジーズ - バレンシアの光ファイバーサービス"
+    },
+    "page.description": {
+      es: "Servicios premium de reparación y mantenimiento de fibra óptica, instalación de cámaras de seguridad y equipos tecnológicos en Valencia.",
+      en: "Premium fiber optic repair and maintenance services, security camera installation and technological equipment in Valencia.",
+      ru: "Премиум услуги по ремонту и обслуживанию оптоволокна, установка камер безопасности и технологического оборудования в Валенсии.",
+      de: "Premium-Glasfaser-Reparatur- und Wartungsdienstleistungen, Sicherheitskamera-Installation und technologische Ausrüstung in Valencia.",
+      uk: "Преміум послуги з ремонту та обслуговування оптоволокна, встановлення камер безпеки та технологічного обладнання у Валенсії.",
+      it: "Servizi premium di riparazione e manutenzione fibra ottica, installazione telecamere di sicurezza e attrezzature tecnologiche a Valencia.",
+      zh: "瓦伦西亚的高端光纤维修和维护服务、安防摄像头安装和技术设备。",
+      fr: "Services premium de réparation et maintenance de fibre optique, installation de caméras de sécurité et équipements technologiques à Valencia.",
+      pt: "Serviços premium de reparação e manutenção de fibra óptica, instalação de câmeras de segurança e equipamentos tecnológicos em Valencia.",
+      nl: "Premium glasvezel reparatie en onderhoudsdiensten, beveiligingscamera installatie en technologische apparatuur in Valencia.",
+      sv: "Premium fiberoptisk reparation och underhållstjänster, säkerhetskamera installation och teknologisk utrustning i Valencia.",
+      da: "Premium fiberoptisk reparation og vedligeholdelsestjenester, sikkerhedskamera installation og teknologisk udstyr i Valencia.",
+      fi: "Premium valokuitu korjaus- ja huoltopalvelut, turvakamera asennus ja teknologiset laitteet Valenciassa.",
+      no: "Premium fiberoptisk reparasjon og vedlikeholdstjenester, sikkerhetskamera installasjon og teknologisk utstyr i Valencia.",
+      is: "Premium ljósleiðari viðgerðar- og viðhaldsþjónusta, öryggismyndavéla uppsetning og tæknibúnaður í Valencia.",
+      pl: "Usługi premium naprawy i konserwacji światłowodów, instalacja kamer bezpieczeństwa i sprzętu technologicznego w Walencji.",
+      cs: "Premium služby oprav a údržby optických vláken, instalace bezpečnostních kamer a technologického vybavení ve Valencii.",
+      sk: "Premium služby opráv a údržby optických vlákien, inštalácia bezpečnostných kamier a technologického vybavenia vo Valencii.",
+      hu: "Prémium optikai szál javítási és karbantartási szolgáltatások, biztonsági kamera telepítés és technológiai berendezések Valenciában.",
+      ro: "Servicii premium de reparare și întreținere fibră optică, instalare camere de securitate și echipamente tehnologice în Valencia.",
+      bg: "Премиум услуги за ремонт и поддръжка на оптични влакна, инсталиране на камери за сигурност и технологично оборудване във Валенсия.",
+      hr: "Premium usluge popravka i održavanja optičkih vlakana, instalacija sigurnosnih kamera i tehnološke opreme u Valenciji.",
+      sl: "Premium storitve popravila in vzdrževanja optičnih vlaken, namestitev varnostnih kamer in tehnološke opreme v Valenciji.",
+      rs: "Премијум услуге поправке и одржавања оптичких влакана, инсталација сигурносних камера и технолошке опреме у Валенсији.",
+      mk: "Премиум услуги за поправка и одржување на оптички влакна, инсталација на сигурносни камери и технолошка опрема во Валенсија.",
+      et: "Premium optilise kiudude parandus- ja hooldusteenused, turvakaamerate paigaldus ja tehnoloogiline varustus Valencias.",
+      lv: "Premium optisko šķiedru remonta un apkopes pakalpojumi, drošības kameru uzstādīšana un tehnoloģiskā aprīkojuma Valensijā.",
+      lt: "Premium optinio pluošto remonto ir priežiūros paslaugos, saugumo kamerų įrengimas ir technologinė įranga Valensijoje.",
+      el: "Premium υπηρεσίες επισκευής και συντήρησης οπτικών ινών, εγκατάσταση καμερών ασφαλείας και τεχνολογικός εξοπλισμός στη Βαλένθια.",
+      mt: "Servizzi premium ta' tiswija u manutenzjoni tal-fibra ottika, installazzjoni ta' kameras tas-sigurtà u tagħmir teknoloġiku f'Valencia.",
+      ga: "Seirbhísí préimiam deisiúcháin agus cothabhála snáthaide optúla, suiteáil ceamaraí slándála agus trealamh teicneolaíochta i Valencia.",
+      cy: "Gwasanaethau premiwm atgyweirio a chynnal ffibr optig, gosod camerâu diogelwch ac offer technolegol yn Valencia.",
+      eu: "Fibra optikoko konponketa eta mantentze zerbitzu premiumak, segurtasun kameraren instalazioa eta ekipamendu teknologikoa Valentzian.",
+      ca: "Serveis premium de reparació i manteniment de fibra òptica, instal·lació de càmeres de seguretat i equipament tecnològic a València.",
+      gl: "Servizos premium de reparación e mantemento de fibra óptica, instalación de cámaras de seguridade e equipamento tecnolóxico en Valencia.",
+      tr: "Valencia'da premium fiber optik onarım ve bakım hizmetleri, güvenlik kamerası kurulumu ve teknolojik ekipman.",
+      ar: "خدمات متميزة لإصلاح وصيانة الألياف البصرية، تركيب كاميرات الأمان والمعدات التكنولوجية في فالنسيا.",
+      ja: "バレンシアでのプレミアム光ファイバー修理・メンテナンスサービス、セキュリティカメラ設置、技術機器。"
+    },
+    // Header
+    "header.title": {
+      es: "Arcane Tecnologías",
+      en: "Arcane Technologies",
+      ru: "Аркейн Технологии",
+      de: "Arcane Technologien",
+      uk: "Аркейн Технології",
+      it: "Arcane Tecnologie",
+      zh: "奥术科技",
+      fr: "Arcane Technologies",
+      pt: "Arcane Tecnologias",
+      nl: "Arcane Technologieën",
+      sv: "Arcane Teknik",
+      da: "Arcane Teknologi",
+      fi: "Arcane Teknologia",
+      no: "Arcane Teknologi",
+      is: "Arcane Tækni",
+      pl: "Arcane Technologie",
+      cs: "Arcane Technologie",
+      sk: "Arcane Technológie",
+      hu: "Arcane Technológiák",
+      ro: "Arcane Tehnologii",
+      bg: "Аркейн Технологии",
+      hr: "Arcane Tehnologije",
+      sl: "Arcane Tehnologije",
+      rs: "Аркејн Технологије",
+      mk: "Аркејн Технологии",
+      et: "Arcane Tehnoloogiad",
+      lv: "Arcane Tehnoloģijas",
+      lt: "Arcane Technologijos",
+      el: "Arcane Τεχνολογίες",
+      mt: "Arcane Teknoloġiji",
+      ga: "Arcane Teicneolaíochtaí",
+      cy: "Arcane Technolegau",
+      eu: "Arcane Teknologiak",
+      ca: "Arcane Tecnologies",
+      gl: "Arcane Tecnoloxías",
+      tr: "Arcane Teknolojileri",
+      ar: "تقنيات أركين",
+      ja: "アルケイン・テクノロジーズ"
+    },
+    "header.subtitle": {
+      es: "Servicios de Fibra Óptica",
+      en: "Fiber Optic Services",
+      ru: "Услуги оптоволокна",
+      de: "Glasfaser-Dienstleistungen",
+      uk: "Послуги оптоволокна",
+      it: "Servizi Fibra Ottica",
+      zh: "光纤服务",
+      fr: "Services en Fibre Optique",
+      pt: "Serviços de Fibra Óptica",
+      nl: "Glasvezel Diensten",
+      sv: "Fiberoptiska Tjänster",
+      da: "Fiberoptiske Tjenester",
+      fi: "Valokuitupalvelut",
+      no: "Fiberoptiske Tjenester",
+      is: "Ljósleiðaraþjónusta",
+      pl: "Usługi Światłowodowe",
+      cs: "Optické služby",
+      sk: "Optické služby",
+      hu: "Optikai szálak szolgáltatásai",
+      ro: "Servicii de Fibră Optică",
+      bg: "Услуги за оптични влакна",
+      hr: "Usluge optičkih vlakana",
+      sl: "Storitve optičnih vlaken",
+      rs: "Услуге оптичких влакана",
+      mk: "Услуги за оптички влакна",
+      et: "Optilise kiudude teenused",
+      lv: "Optisko šķiedru pakalpojumi",
+      lt: "Optinio pluošto paslaugos",
+      el: "Υπηρεσίες Οπτικών Ινών",
+      mt: "Servizzi tal-Fibra Ottika",
+      ga: "Seirbhísí Snáthaide Optúla",
+      cy: "Gwasanaethau Ffibr Optig",
+      eu: "Fibra optikoko zerbitzuak",
+      ca: "Serveis de Fibra Òptica",
+      gl: "Servizos de Fibra Óptica",
+      tr: "Fiber Optik Hizmetleri",
+      ar: "خدمات الألياف البصرية",
+      ja: "光ファイバーサービス"
+    },
+    // Navegación
+    "nav.home": {
+      es: "Inicio",
+      en: "Home",
+      ru: "Главная",
+      de: "Startseite",
+      uk: "Головна",
+      it: "Home",
+      zh: "首页",
+      fr: "Accueil",
+      pt: "Início",
+      nl: "Home",
+      sv: "Hem",
+      da: "Hjem",
+      fi: "Koti",
+      no: "Hjem",
+      is: "Heim",
+      pl: "Strona główna",
+      cs: "Domů",
+      sk: "Domov",
+      hu: "Főoldal",
+      ro: "Acasă",
+      bg: "Начало",
+      hr: "Početna",
+      sl: "Domov",
+      rs: "Почетна",
+      mk: "Почетна",
+      et: "Avaleht",
+      lv: "Sākums",
+      lt: "Pradžia",
+      el: "Αρχική",
+      mt: "Dar",
+      ga: "Baile",
+      cy: "Cartref",
+      eu: "Hasiera",
+      ca: "Inici",
+      gl: "Inicio",
+      tr: "Ana Sayfa",
+      ar: "الرئيسية",
+      ja: "ホーム"
+    },
+    "nav.services": {
+      es: "Servicios",
+      en: "Services",
+      ru: "Услуги",
+      de: "Dienstleistungen",
+      uk: "Послуги",
+      it: "Servizi",
+      zh: "服务",
+      fr: "Services",
+      pt: "Serviços",
+      nl: "Diensten",
+      sv: "Tjänster",
+      da: "Tjenester",
+      fi: "Palvelut",
+      no: "Tjenester",
+      is: "Þjónusta",
+      pl: "Usługi",
+      cs: "Služby",
+      sk: "Služby",
+      hu: "Szolgáltatások",
+      ro: "Servicii",
+      bg: "Услуги",
+      hr: "Usluge",
+      sl: "Storitve",
+      rs: "Услуге",
+      mk: "Услуги",
+      et: "Teenused",
+      lv: "Pakalpojumi",
+      lt: "Paslaugos",
+      el: "Υπηρεσίες",
+      mt: "Servizzi",
+      ga: "Seirbhísí",
+      cy: "Gwasanaethau",
+      eu: "Zerbitzuak",
+      ca: "Serveis",
+      gl: "Servizos",
+      tr: "Hizmetler",
+      ar: "الخدمات",
+      ja: "サービス"
+    },
+    "nav.gallery": {
+      es: "Galería",
+      en: "Gallery",
+      ru: "Галерея",
+      de: "Galerie",
+      uk: "Галерея",
+      it: "Galleria",
+      zh: "画廊",
+      fr: "Galerie",
+      pt: "Galeria",
+      nl: "Galerij",
+      sv: "Galleri",
+      da: "Galleri",
+      fi: "Galleria",
+      no: "Galleri",
+      is: "Myndasafn",
+      pl: "Galeria",
+      cs: "Galerie",
+      sk: "Galéria",
+      hu: "Galéria",
+      ro: "Galerie",
+      bg: "Галерия",
+      hr: "Galerija",
+      sl: "Galerija",
+      rs: "Галерија",
+      mk: "Галерија",
+      et: "Galerii",
+      lv: "Galerija",
+      lt: "Galerija",
+      el: "Γκαλερί",
+      mt: "Gallerija",
+      ga: "Dánlann",
+      cy: "Oriel",
+      eu: "Galeria",
+      ca: "Galeria",
+      gl: "Galería",
+      tr: "Galeri",
+      ar: "المعرض",
+      ja: "ギャラリー"
+    },
+    "nav.contact": {
+      es: "Contacto",
+      en: "Contact",
+      ru: "Контакты",
+      de: "Kontakt",
+      uk: "Контакти",
+      it: "Contatto",
+      zh: "联系",
+      fr: "Contact",
+      pt: "Contacto",
+      nl: "Contact",
+      sv: "Kontakt",
+      da: "Kontakt",
+      fi: "Yhteystiedot",
+      no: "Kontakt",
+      is: "Samband",
+      pl: "Kontakt",
+      cs: "Kontakt",
+      sk: "Kontakt",
+      hu: "Kapcsolat",
+      ro: "Contact",
+      bg: "Контакт",
+      hr: "Kontakt",
+      sl: "Stik",
+      rs: "Контакт",
+      mk: "Контакт",
+      et: "Kontakt",
+      lv: "Kontakti",
+      lt: "Kontaktai",
+      el: "Επικοινωνία",
+      mt: "Kuntatt",
+      ga: "Teagmháil",
+      cy: "Cyswllt",
+      eu: "Kontaktua",
+      ca: "Contacte",
+      gl: "Contacto",
+      tr: "İletişim",
+      ar: "اتصل بنا",
+      ja: "お問い合わせ"
+    },
+    // WhatsApp Button
+    "whatsapp.btn": {
+      es: "WhatsApp",
+      en: "WhatsApp",
+      ru: "WhatsApp",
+      de: "WhatsApp",
+      uk: "WhatsApp",
+      it: "WhatsApp",
+      zh: "WhatsApp",
+      fr: "WhatsApp",
+      pt: "WhatsApp",
+      nl: "WhatsApp",
+      sv: "WhatsApp",
+      da: "WhatsApp",
+      fi: "WhatsApp",
+      no: "WhatsApp",
+      is: "WhatsApp",
+      pl: "WhatsApp",
+      cs: "WhatsApp",
+      sk: "WhatsApp",
+      hu: "WhatsApp",
+      ro: "WhatsApp",
+      bg: "WhatsApp",
+      hr: "WhatsApp",
+      sl: "WhatsApp",
+      rs: "WhatsApp",
+      mk: "WhatsApp",
+      et: "WhatsApp",
+      lv: "WhatsApp",
+      lt: "WhatsApp",
+      el: "WhatsApp",
+      mt: "WhatsApp",
+      ga: "WhatsApp",
+      cy: "WhatsApp",
+      eu: "WhatsApp",
+      ca: "WhatsApp",
+      gl: "WhatsApp",
+      tr: "WhatsApp",
+      ar: "واتساب",
+      ja: "WhatsApp"
+    },
+    // Hero Section
+    "hero.badge": {
+      es: "Servicio Premium Exclusivo",
+      en: "Exclusive Premium Service",
+      ru: "Эксклюзивный премиум сервис",
+      de: "Exklusiver Premium-Service",
+      uk: "Ексклюзивний преміум сервіс",
+      it: "Servizio Premium Esclusivo",
+      zh: "专属高端服务",
+      fr: "Service Premium Exclusif",
+      pt: "Serviço Premium Exclusivo",
+      nl: "Exclusieve Premium Service",
+      sv: "Exklusiv Premium Service",
+      da: "Eksklusiv Premium Service",
+      fi: "Eksklusiivinen Premium-palvelu",
+      no: "Eksklusiv Premium Service",
+      is: "Einkaréttindi Premium þjónusta",
+      pl: "Ekskluzywna Usługa Premium",
+      cs: "Exkluzivní Premium služba",
+      sk: "Exkluzívna Premium služba",
+      hu: "Exkluzív Prémium Szolgáltatás",
+      ro: "Serviciu Premium Exclusiv",
+      bg: "Ексклузивна премиум услуга",
+      hr: "Ekskluzivna Premium usluga",
+      sl: "Ekskluzivna Premium storitev",
+      rs: "Ексклузивна премијум услуга",
+      mk: "Ексклузивна премиум услуга",
+      et: "Eksklusiivne Premium teenus",
+      lv: "Ekskluzīvs Premium pakalpojums",
+      lt: "Išskirtinė Premium paslauga",
+      el: "Αποκλειστική Premium Υπηρεσία",
+      mt: "Servizz Premium Esklużiv",
+      ga: "Seirbhís Premium Eisiach",
+      cy: "Gwasanaeth Premium Unigryw",
+      eu: "Premium zerbitzu esklusiboa",
+      ca: "Servei Premium Exclusiu",
+      gl: "Servizo Premium Exclusivo",
+      tr: "Özel Premium Hizmet",
+      ar: "خدمة متميزة حصرية",
+      ja: "独占プレミアムサービス"
+  },
+  "hero.title": {
+    es: "Tecnología de Elite para Clientes",
+    en: "Elite Technology for Clients",
+    ru: "Элитные технологии для клиентов",
+    de: "Elite-Technologie für Kunden",
+    uk: "Елітні технології для клієнтів",
+    it: "Tecnologia Elite per Clienti",
+    zh: "客户精英技术",
+    fr: "Technologie Elite pour Clients",
+    pt: "Tecnologia Elite para Clientes",
+    nl: "Elite Technologie voor Klanten",
+    sv: "Elite Teknik för Kunder",
+    da: "Elite Teknologi for Kunder",
+    fi: "Elite Teknologia Asiakkaille",
+    no: "Elite Teknologi for Kunder",
+    is: "Elite tækni fyrir viðskiptavini",
+    pl: "Technologia Elite dla Klientów",
+    cs: "Elite technologie pro klienty",
+    sk: "Elite technológie pre klientov",
+    hu: "Elite Technológia Ügyfeleknek",
+    ro: "Tehnologie Elite pentru Clienți",
+    bg: "Елитни технологии за клиенти",
+    hr: "Elite tehnologija za klijente",
+    sl: "Elite tehnologija za stranke",
+    rs: "Елитна технологија за клијенте",
+    mk: "Елитна технологија за клиенти",
+    et: "Elite tehnoloogia klientidele",
+    lv: "Elite tehnoloģija klientiem",
+    lt: "Elite technologija klientams",
+    el: "Elite Τεχνολογία για Πελάτες",
+    mt: "Teknoloġija Elite għall-Klijenti",
+    ga: "Teicneolaíocht Elite do Chliaint",
+    cy: "Technoleg Elite ar gyfer Cleientiaid",
+    eu: "Bezeroentzako Elite teknologia",
+    ca: "Tecnologia Elite per a Clients",
+    gl: "Tecnoloxía Elite para Clientes",
+    tr: "Müşteriler için Elite Teknoloji",
+    ar: "تكنولوجيا النخبة للعملاء",
+    ja: "クライアント向けエリート技術"
+  },
+  "hero.description": {
+    es: "Servicios tecnológicos premium para residencias y empresas. Instalación y mantenimiento especializado con los más altos estándares de calidad.",
+    en: "Premium technology services for residences and businesses. Specialized installation and maintenance with the highest quality standards.",
+    ru: "Премиум технологические услуги для резиденций и предприятий. Специализированная установка и обслуживание с высочайшими стандартами качества.",
+    de: "Premium-Technologiedienstleistungen für Wohnungen und Unternehmen. Spezialisierte Installation und Wartung mit höchsten Qualitätsstandards.",
+    uk: "Преміум технологічні послуги для резиденцій та підприємств. Спеціалізована установка та обслуговування з найвищими стандартами якості.",
+    it: "Servizi tecnologici premium per residenze e aziende. Installazione e manutenzione specializzata con i più alti standard di qualità.",
+    zh: "为住宅和企业提供高端技术服务。专业安装和维护，具有最高的质量标准。",
+    fr: "Services technologiques premium pour résidences et entreprises. Installation et maintenance spécialisées avec les plus hauts standards de qualité.",
+    pt: "Serviços tecnológicos premium para residências e empresas. Instalação e manutenção especializadas com os mais altos padrões de qualidade.",
+    nl: "Premium technologiediensten voor woningen en bedrijven. Gespecialiseerde installatie en onderhoud met de hoogste kwaliteitsnormen.",
+    sv: "Premium teknologitjänster för bostäder och företag. Specialiserad installation och underhåll med högsta kvalitetsstandarder.",
+    da: "Premium teknologitjenester til boliger og virksomheder. Specialiseret installation og vedligeholdelse med de højeste kvalitetsstandarder.",
+    fi: "Premium teknologiapalvelut asuinrakennuksille ja yrityksille. Erikoistunut asennus ja huolto korkeimmilla laatustandardeilla.",
+    no: "Premium teknologitjenester for boliger og bedrifter. Spesialisert installasjon og vedlikehold med høyeste kvalitetsstandarder.",
+    is: "Premium tækniþjónusta fyrir íbúðir og fyrirtæki. Sérhæfð uppsetning og viðhald með hæstu gæðastöðlum.",
+    pl: "Usługi technologiczne premium dla mieszkań i firm. Specjalistyczna instalacja i konserwacja z najwyższymi standardami jakości.",
+    cs: "Premium technologické služby pro rezidence a podniky. Specializovaná instalace a údržba s nejvyššími standardy kvality.",
+    sk: "Premium technologické služby pre rezidencie a podniky. Špecializovaná inštalácia a údržba s najvyššími štandardmi kvality.",
+    hu: "Prémium technológiai szolgáltatások lakóházak és vállalkozások számára. Specializált telepítés és karbantartás a legmagasabb minőségi szabványokkal.",
+    ro: "Servicii tehnologice premium pentru reședințe și întreprinderi. Instalare și întreținere specializată cu cele mai înalte standarde de calitate.",
+    bg: "Премиум технологични услуги за жилища и предприятия. Специализирана инсталация и поддръжка с най-високите стандарти за качество.",
+    hr: "Premium tehnološke usluge za rezidencije i tvrtke. Specijalizirana instalacija i održavanje s najvišim standardima kvalitete.",
+    sl: "Premium tehnološke storitve za rezidence in podjetja. Specializirana namestitev in vzdrževanje z najvišjimi standardi kakovosti.",
+    rs: "Премијум технолошке услуге за резиденције и предузећа. Специјализована инсталација и одржавање са највишим стандардима квалитета.",
+    mk: "Премиум технолошки услуги за резиденции и претпријатија. Специјализирана инсталација и одржување со највисоки стандарди за квалитет.",
+    et: "Premium tehnoloogiateenused elumajade ja ettevõtete jaoks. Spetsialiseeritud paigaldus ja hooldus kõrgeimate kvaliteedistandarditega.",
+    lv: "Premium tehnoloģiju pakalpojumi dzīvojamām mājām un uzņēmumiem. Specializēta uzstādīšana un apkope ar augstākajiem kvalitātes standartiem.",
+    lt: "Premium technologijų paslaugos gyvenamoms patalpoms ir verslui. Specializuotas montavimas ir priežiūra pagal aukščiausius kokybės standartus.",
+    el: "Premium τεχνολογικές υπηρεσίες για κατοικίες και επιχειρήσεις. Εξειδικευμένη εγκατάσταση και συντήρηση με τα υψηλότερα πρότυπα ποιότητας.",
+    mt: "Servizzi teknoloġiċi premium għar-residenzi u n-negozji. Installazzjoni u manutenzjoni speċjalizzata bl-ogħla standards ta' kwalità.",
+    ga: "Seirbhísí teicneolaíochta préimiam d'áitribh cónaithe agus gnólachtaí. Suiteáil agus cothabháil speisialaithe leis na caighdeáin cháilíochta is airde.",
+    cy: "Gwasanaethau technoleg premiwm ar gyfer preswylfeydd a busnesau. Gosod a chynnal arbenigol gyda'r safonau ansawdd uchaf.",
+    eu: "Etxebizitza eta enpresentzako premium teknologia zerbitzuak. Instalazio eta mantentze espezializatua kalitate estandar gorenarekin.",
+    ca: "Serveis tecnològics premium per a residències i empreses. Instal·lació i manteniment especialitzat amb els estàndards de qualitat més alts.",
+    gl: "Servizos tecnolóxicos premium para residencias e empresas. Instalación e mantemento especializado cos máis altos estándares de calidade.",
+    tr: "Konutlar ve işletmeler için premium teknoloji hizmetleri. En yüksek kalite standartlarıyla uzman kurulum ve bakım.",
+    ar: "خدمات تكنولوجية متميزة للمساكن والشركات. تركيب وصيانة متخصصة بأعلى معايير الجودة.",
+    ja: "住宅および企業向けのプレミアム技術サービス。最高品質基準による専門的な設置とメンテナンス。"
+  },
+  "hero.location": {
+    es: "Especialistas en Valencia - Chalets y Comunidades",
+    en: "Valencia Specialists - Villas and Communities",
+    ru: "Специалисты в Валенсии - Виллы и сообщества",
+    de: "Valencia-Spezialisten - Villen und Gemeinden",
+    uk: "Спеціалісти у Валенсії - Вілли та спільноти",
+    it: "Specialisti a Valencia - Ville e Comunità",
+    zh: "瓦伦西亚专家 - 别墅和社区",
+    fr: "Spécialistes à Valencia - Villas et Communautés",
+    pt: "Especialistas em Valencia - Villas e Comunidades",
+    nl: "Valencia Specialisten - Villa's en Gemeenschappen",
+    sv: "Valencia Specialister - Villor och Samhällen",
+    da: "Valencia Specialister - Villaer og Samfund",
+    fi: "Valencia Asiantuntijat - Huvilat ja Yhteisöt",
+    no: "Valencia Spesialister - Villaer og Samfunn",
+    is: "Valencia sérfræðingar - Villur og samfélög",
+    pl: "Specjaliści w Walencji - Wille i Społeczności",
+    cs: "Valencia specialisté - Vily a komunity",
+    sk: "Valencia špecialisti - Vily a komunity",
+    hu: "Valencia Szakértők - Villák és Közösségek",
+    ro: "Specialiști din Valencia - Vile și Comunități",
+    bg: "Специалисти във Валенсия - Вили и общности",
+    hr: "Valencia stručnjaci - Vile i zajednice",
+    sl: "Valencia strokovnjaki - Vile in skupnosti",
+    rs: "Валенсија стручњаци - Виле и заједнице",
+    mk: "Валенсија специјалисти - Вили и заедници",
+    et: "Valencia spetsialistid - Villad ja kogukonnad",
+    lv: "Valencia speciālisti - Villas un kopienas",
+    lt: "Valencia specialistai - Vilos ir bendruomenės",
+    el: "Ειδικοί της Βαλένθια - Βίλες και Κοινότητες",
+    mt: "Speċjalisti ta' Valencia - Villas u Komunitajiet",
+    ga: "Saineolaí Valencia - Villanna agus Pobail",
+    cy: "Arbenigwyr Valencia - Filas a Chymunedau",
+    eu: "Valentziako adituak - Txaletak eta komunitateak",
+    ca: "Especialistes a València - Xalets i Comunitats",
+    gl: "Especialistas en Valencia - Chalets e Comunidades",
+    tr: "Valencia Uzmanları - Villalar ve Topluluklar",
+    ar: "خبراء فالنسيا - الفيلات والمجتمعات",
+    ja: "バレンシアの専門家 - ヴィラとコミュニティ"
+  },
+  "hero.location.desc": {
+    es: "Experiencia especializada en reparaciones y mantenimiento",
+    en: "Specialized experience in repairs and maintenance",
+    ru: "Специализированный опыт в ремонте и обслуживании",
+    de: "Spezialisierte Erfahrung in Reparaturen und Wartung",
+    uk: "Спеціалізований досвід у ремонті та обслуговуванні",
+    it: "Esperienza specializzata in riparazioni e manutenzione",
+    zh: "维修和保养方面的专业经验",
+    fr: "Expérience spécialisée en réparations et maintenance",
+    pt: "Experiência especializada em reparações e manutenção",
+    nl: "Gespecialiseerde ervaring in reparaties en onderhoud",
+    sv: "Specialiserad erfarenhet av reparationer och underhåll",
+    da: "Specialiseret erfaring med reparationer og vedligeholdelse",
+    fi: "Erikoistunut kokemus korjauksista ja huollosta",
+    no: "Spesialisert erfaring med reparasjoner og vedlikehold",
+    is: "Sérhæfð reynsla í viðgerðum og viðhaldi",
+    pl: "Specjalistyczne doświadczenie w naprawach i konserwacji",
+    cs: "Specializované zkušenosti s opravami a údržbou",
+    sk: "Špecializované skúsenosti s opravami a údržbou",
+    hu: "Specializált tapasztalat javításokban és karbantartásban",
+    ro: "Experiență specializată în reparații și întreținere",
+    bg: "Специализиран опит в ремонти и поддръжка",
+    hr: "Specijalizirano iskustvo u popravcima i održavanju",
+    sl: "Specializirane izkušnje pri popravilih in vzdrževanju",
+    rs: "Специјализовано искуство у поправкама и одржавању",
+    mk: "Специјализирано искуство во поправки и одржување",
+    et: "Spetsialiseeritud kogemus paranduste ja hoolduse alal",
+    lv: "Specializēta pieredze remontā un apkopē",
+    lt: "Specializuotas patyrimas remonto ir priežiūros srityje",
+    el: "Εξειδικευμένη εμπειρία σε επισκευές και συντήρηση",
+    mt: "Esperjenza speċjalizzata f'tiswijiet u manutenzjoni",
+    ga: "Taithí speisialaithe i ndeisiúcháin agus cothabháil",
+    cy: "Profiad arbenigol mewn atgyweiriadau a chynnal a chadw",
+    eu: "Konponketa eta mantentze arloan esperientzia espezializatua",
+    ca: "Experiència especialitzada en reparacions i manteniment",
+    gl: "Experiencia especializada en reparacións e mantemento",
+    tr: "Onarım ve bakımda uzman deneyim",
+    ar: "خبرة متخصصة في الإصلاحات والصيانة",
+    ja: "修理とメンテナンスの専門経験"
+  },
+  "hero.cta1.text": {
+    es: "Agendar Cita",
+    en: "Schedule Appointment",
+    ru: "Записаться на прием",
+    de: "Termin vereinbaren",
+    uk: "Записатися на прийом",
+    it: "Prenota Appuntamento",
+    zh: "预约",
+    fr: "Prendre Rendez-vous",
+    pt: "Agendar Consulta",
+    nl: "Afspraak Maken",
+    sv: "Boka Tid",
+    da: "Book Tid",
+    fi: "Varaa Aika",
+    no: "Book Tid",
+    is: "Bóka tíma",
+    pl: "Umów Wizytę",
+    cs: "Naplánovat schůzku",
+    sk: "Naplánovať stretnutie",
+    hu: "Időpont Foglalás",
+    ro: "Programează Întâlnire",
+    bg: "Запази час",
+    hr: "Zakaži termin",
+    sl: "Rezerviraj termin",
+    rs: "Закажи термин",
+    mk: "Закажи термин",
+    et: "Broneeri aeg",
+    lv: "Rezervēt laiku",
+    lt: "Rezervuoti laiką",
+    el: "Κλείσε Ραντεβού",
+    mt: "Ibbukkja Appuntament",
+    ga: "Socraigh Coinne",
+    cy: "Trefnu Apwyntiad",
+    eu: "Hitzordu bat hartu",
+    ca: "Concertar Cita",
+    gl: "Concertar Cita",
+    tr: "Randevu Al",
+    ar: "حجز موعد",
+    ja: "予約する"
+  },
+  "hero.cta2.text": {
+    es: "Contactar por WhatsApp",
+    en: "Contact via WhatsApp",
+    ru: "Связаться через WhatsApp",
+    de: "Kontakt über WhatsApp",
+    uk: "Зв'язатися через WhatsApp",
+    it: "Contatta via WhatsApp",
+    zh: "通过WhatsApp联系",
+    fr: "Contacter via WhatsApp",
+    pt: "Contactar via WhatsApp",
+    nl: "Contact via WhatsApp",
+    sv: "Kontakta via WhatsApp",
+    da: "Kontakt via WhatsApp",
+    fi: "Ota yhteyttä WhatsApp:lla",
+    no: "Kontakt via WhatsApp",
+    is: "Hafðu samband í gegnum WhatsApp",
+    pl: "Skontaktuj się przez WhatsApp",
+    cs: "Kontaktujte přes WhatsApp",
+    sk: "Kontaktujte cez WhatsApp",
+    hu: "Kapcsolat WhatsApp-on",
+    ro: "Contactează prin WhatsApp",
+    bg: "Свържи се чрез WhatsApp",
+    hr: "Kontaktiraj putem WhatsApp",
+    sl: "Stik prek WhatsApp",
+    rs: "Контактирај преко WhatsApp",
+    mk: "Контактирај преку WhatsApp",
+    et: "Võta ühendust WhatsApp kaudu",
+    lv: "Sazināties caur WhatsApp",
+    lt: "Susisiekite per WhatsApp",
+    el: "Επικοινωνία μέσω WhatsApp",
+    mt: "Ikkuntattja permezz ta' WhatsApp",
+    ga: "Déan teagmháil trí WhatsApp",
+    cy: "Cysylltu drwy WhatsApp",
+    eu: "WhatsApp bidez harremanetan jarri",
+    ca: "Contactar per WhatsApp",
+    gl: "Contactar por WhatsApp",
+    tr: "WhatsApp ile İletişim",
+    ar: "تواصل عبر واتساب",
+    ja: "WhatsAppで連絡"
+  },
+  // Stats
+  "stats.clients": {
+    es: "+500 Clientes",
+    en: "+500 Clients",
+    ru: "+500 Клиентов",
+    de: "+500 Kunden",
+    uk: "+500 Клієнтів",
+    it: "+500 Clienti",
+    zh: "+500 客户",
+    fr: "+500 Clients",
+    pt: "+500 Clientes",
+    nl: "+500 Klanten",
+    sv: "+500 Kunder",
+    da: "+500 Kunder",
+    fi: "+500 Asiakasta",
+    no: "+500 Kunder",
+    is: "+500 Viðskiptavinir",
+    pl: "+500 Klientów",
+    cs: "+500 Klientů",
+    sk: "+500 Klientov",
+    hu: "+500 Ügyfél",
+    ro: "+500 Clienți",
+    bg: "+500 Клиенти",
+    hr: "+500 Klijenata",
+    sl: "+500 Strank",
+    rs: "+500 Клијената",
+    mk: "+500 Клиенти",
+    et: "+500 Klienti",
+    lv: "+500 Klienti",
+    lt: "+500 Klientų",
+    el: "+500 Πελάτες",
+    mt: "+500 Klijenti",
+    ga: "+500 Cliaint",
+    cy: "+500 Cleient",
+    eu: "+500 Bezero",
+    ca: "+500 Clients",
+    gl: "+500 Clientes",
+    tr: "+500 Müşteri",
+    ar: "+500 عميل",
+    ja: "+500 クライアント"
+  },
+  "stats.satisfied": {
+    es: "Satisfechos en Valencia",
+    en: "Satisfied in Valencia",
+    ru: "Довольных в Валенсии",
+    de: "Zufrieden in Valencia",
+    uk: "Задоволених у Валенсії",
+    it: "Soddisfatti a Valencia",
+    zh: "在瓦伦西亚满意",
+    fr: "Satisfaits à Valencia",
+    pt: "Satisfeitos em Valencia",
+    nl: "Tevreden in Valencia",
+    sv: "Nöjda i Valencia",
+    da: "Tilfredse i Valencia",
+    fi: "Tyytyväisiä Valenciassa",
+    no: "Fornøyde i Valencia",
+    is: "Ánægðir í Valencia",
+    pl: "Zadowolonych w Walencji",
+    cs: "Spokojených ve Valencii",
+    sk: "Spokojných vo Valencii",
+    hu: "Elégedett Valenciában",
+    ro: "Mulțumiți în Valencia",
+    bg: "Доволни във Валенсия",
+    hr: "Zadovoljnih u Valenciji",
+    sl: "Zadovoljnih v Valenciji",
+    rs: "Задовољних у Валенсији",
+    mk: "Задоволни во Валенсија",
+    et: "Rahul Valencias",
+    lv: "Apmierināti Valensijā",
+    lt: "Patenkinti Valensijoje",
+    el: "Ικανοποιημένοι στη Βαλένθια",
+    mt: "Sodisfatti f'Valencia",
+    ga: "Sásta i Valencia",
+    cy: "Bodlon yn Valencia",
+    eu: "Pozik Valentzian",
+    ca: "Satisfets a València",
+    gl: "Satisfeitos en Valencia",
+    tr: "Valencia'da Memnun",
+    ar: "راضون في فالنسيا",
+    ja: "バレンシアで満足"
+  },
+  // Certification
+  "cert.certified": {
+    es: "Certificados",
+    en: "Certified",
+    ru: "Сертифицированы",
+    de: "Zertifiziert",
+    uk: "Сертифіковані",
+    it: "Certificati",
+    zh: "认证",
+    fr: "Certifiés",
+    pt: "Certificados",
+    nl: "Gecertificeerd",
+    sv: "Certifierade",
+    da: "Certificerede",
+    fi: "Sertifioidut",
+    no: "Sertifiserte",
+    is: "Vottaðir",
+    pl: "Certyfikowani",
+    cs: "Certifikováni",
+    sk: "Certifikovaní",
+    hu: "Tanúsítottak",
+    ro: "Certificați",
+    bg: "Сертифицирани",
+    hr: "Certificirani",
+    sl: "Certificirani",
+    rs: "Сертификовани",
+    mk: "Сертифицирани",
+    et: "Sertifitseeritud",
+    lv: "Sertificēti",
+    lt: "Sertifikuoti",
+    el: "Πιστοποιημένοι",
+    mt: "Ċertifikati",
+    ga: "Deimhnithe",
+    cy: "Ardystiedig",
+    eu: "Ziurtatutak",
+    ca: "Certificats",
+    gl: "Certificados",
+    tr: "Sertifikalı",
+    ar: "معتمدون",
+    ja: "認定済み"
+  },
+  "cert.premium": {
+    es: "Premium",
+    en: "Premium",
+    ru: "Премиум",
+    de: "Premium",
+    uk: "Преміум",
+    it: "Premium",
+    zh: "高端",
+    fr: "Premium",
+    pt: "Premium",
+    nl: "Premium",
+    sv: "Premium",
+    da: "Premium",
+    fi: "Premium",
+    no: "Premium",
+    is: "Premium",
+    pl: "Premium",
+    cs: "Premium",
+    sk: "Premium",
+    hu: "Prémium",
+    ro: "Premium",
+    bg: "Премиум",
+    hr: "Premium",
+    sl: "Premium",
+    rs: "Премијум",
+    mk: "Премиум",
+    et: "Premium",
+    lv: "Premium",
+    lt: "Premium",
+    el: "Premium",
+    mt: "Premium",
+    ga: "Préimiam",
+    cy: "Premiwm",
+    eu: "Premium",
+    ca: "Premium",
+    gl: "Premium",
+    tr: "Premium",
+    ar: "متميز",
+    ja: "プレミアム"
+  },
+  // Services Section
+  "services.badge": {
+    es: "Nuestros Servicios",
+    en: "Our Services",
+    ru: "Наши услуги",
+    de: "Unsere Dienstleistungen",
+    uk: "Наші послуги",
+    it: "I Nostri Servizi",
+    zh: "我们的服务",
+    fr: "Nos Services",
+    pt: "Nossos Serviços",
+    nl: "Onze Diensten",
+    sv: "Våra Tjänster",
+    da: "Vores Tjenester",
+    fi: "Palvelumme",
+    no: "Våre Tjenester",
+    is: "Okkar þjónusta",
+    pl: "Nasze Usługi",
+    cs: "Naše služby",
+    sk: "Naše služby",
+    hu: "Szolgáltatásaink",
+    ro: "Serviciile Noastre",
+    bg: "Нашите услуги",
+    hr: "Naše usluge",
+    sl: "Naše storitve",
+    rs: "Наше услуге",
+    mk: "Нашите услуги",
+    et: "Meie teenused",
+    lv: "Mūsu pakalpojumi",
+    lt: "Mūsų paslaugos",
+    el: "Οι Υπηρεσίες μας",
+    mt: "Is-Servizzi Tagħna",
+    ga: "Ár Seirbhísí",
+    cy: "Ein Gwasanaethau",
+    eu: "Gure zerbitzuak",
+    ca: "Els Nostres Serveis",
+    gl: "Os Nosos Servizos",
+    tr: "Hizmetlerimiz",
+    ar: "خدماتنا",
+    ja: "私たちのサービス"
+  },
+  "services.title": {
+    es: "Soluciones Tecnológicas Completas",
+    en: "Complete Technology Solutions",
+    ru: "Комплексные технологические решения",
+    de: "Komplette Technologielösungen",
+    uk: "Комплексні технологічні рішення",
+    it: "Soluzioni Tecnologiche Complete",
+    zh: "完整的技术解决方案",
+    fr: "Solutions Technologiques Complètes",
+    pt: "Soluções Tecnológicas Completas",
+    nl: "Volledige Technologie Oplossingen",
+    sv: "Kompletta Teknologilösningar",
+    da: "Komplette Teknologiløsninger",
+    fi: "Täydelliset Teknologiaratkaisut",
+    no: "Komplette Teknologiløsninger",
+    is: "Tæknilausnir að fullu",
+    pl: "Kompletne Rozwiązania Technologiczne",
+    cs: "Kompletní technologická řešení",
+    sk: "Kompletné technologické riešenia",
+    hu: "Teljes Technológiai Megoldások",
+    ro: "Soluții Tehnologice Complete",
+    bg: "Пълни технологични решения",
+    hr: "Potpuna tehnološka rješenja",
+    sl: "Popolne tehnološke rešitve",
+    rs: "Потпуна технолошка решења",
+    mk: "Комплетни технолошки решенија",
+    et: "Täielikud tehnoloogilised lahendused",
+    lv: "Pilnīgi tehnoloģiski risinājumi",
+    lt: "Išsamūs technologiniai sprendimai",
+    el: "Πλήρεις Τεχνολογικές Λύσεις",
+    mt: "Soluzzjonijiet Teknoloġiċi Kompluti",
+    ga: "Réitigh Teicneolaíochta Iomlána",
+    cy: "Atebion Technolegol Cyflawn",
+    eu: "Teknologia irtenbide osoak",
+    ca: "Solucions Tecnològiques Completes",
+    gl: "Solucións Tecnolóxicas Completas",
+    tr: "Eksiksiz Teknoloji Çözümleri",
+    ar: "حلول تكنولوجية شاملة",
+    ja: "完全な技術ソリューション"
+  },
+  "services.description": {
+    es: "Ofrecemos una amplia gama de servicios técnicos especializados para satisfacer todas tus necesidades de conectividad y tecnología.",
+    en: "We offer a wide range of specialized technical services to meet all your connectivity and technology needs.",
+    ru: "Мы предлагаем широкий спектр специализированных технических услуг для удовлетворения всех ваших потребностей в подключении и технологиях.",
+    de: "Wir bieten eine breite Palette spezialisierter technischer Dienstleistungen, um alle Ihre Konnektivitäts- und Technologiebedürfnisse zu erfüllen.",
+    uk: "Ми пропонуємо широкий спектр спеціалізованих технічних послуг для задоволення всіх ваших потреб у підключенні і технологіях.",
+    it: "Offriamo una vasta gamma di servizi tecnici specializzati per soddisfare tutte le tue esigenze di connettività e tecnologia.",
+    zh: "我们提供广泛的专业技术服务，满足您所有的连接和技术需求。",
+    fr: "Nous offrons une large gamme de services techniques spécialisés pour répondre à tous vos besoins en connectivité et technologie.",
+    pt: "Oferecemos uma ampla gama de serviços técnicos especializados para atender a todas as suas necessidades de conectividade e tecnologia.",
+    nl: "Wij bieden een breed scala aan gespecialiseerde technische diensten om aan al uw connectiviteits- en technologiebehoeften te voldoen.",
+    sv: "Vi erbjuder ett brett utbud av specialiserade tekniska tjänster för att möta alla dina anslutnings- och teknikbehov.",
+    da: "Vi tilbyder en bred vifte af specialiserede tekniske tjenester for at opfylde alle dine forbindelses- og teknologibehov.",
+    fi: "Tarjoamme laajan valikoiman erikoistuneita teknisiä palveluita kaikkiin yhteys- ja teknologiatarpeisiinne.",
+    no: "Vi tilbyr et bredt spekter av spesialiserte tekniske tjenester for å møte alle dine tilkoblings- og teknologibehov.",
+    is: "Við bjóðum upp á fjölbreytta sérhæfða tækniþjónustu til að mæta öllum þínum tengingar- og tækniþörfum.",
+    pl: "Oferujemy szeroki zakres specjalistycznych usług technicznych, aby zaspokoić wszystkie Twoje potrzeby w zakresie łączności i technologii.",
+    cs: "Nabízíme širokou škálu specializovaných technických služeb pro splnění všech vašich potřeb v oblasti připojení a technologií.",
+    sk: "Ponúkame širokú škálu špecializovaných technických služieb na splnenie všetkých vašich potrieb v oblasti pripojenia a technológií.",
+    hu: "Széles körű specializált műszaki szolgáltatásokat kínálunk minden kapcsolódási és technológiai igény kielégítésére.",
+    ro: "Oferim o gamă largă de servicii tehnice specializate pentru a satisface toate nevoile dumneavoastră de conectivitate și tehnologie.",
+    bg: "Предлагаме широка гама от специализирани технически услуги за задоволяване на всички ваши нужди от свързаност и технологии.",
+    hr: "Nudimo širok spektar specijaliziranih tehničkih usluga za zadovoljavanje svih vaših potreba za povezivanjem i tehnologijom.",
+    sl: "Ponujamo široko paleto specializiranih tehničnih storitev za izpolnjevanje vseh vaših potreb po povezljivosti in tehnologiji.",
+    rs: "Нудимо широк спектар специјализованих техничких услуга за задовољавање свих ваших потреба за повезивањем и технологијом.",
+    mk: "Нудиме широк спектар на специјализирани технички услуги за задоволување на сите ваши потреби за поврзување и технологија.",
+    et: "Pakume laia valikut spetsialiseeritud tehnilisi teenuseid kõigi teie ühenduvus- ja tehnoloogiavajaduste rahuldamiseks.",
+    lv: "Mēs piedāvājam plašu specializēto tehnisko pakalpojumu klāstu, lai apmierinātu visas jūsu savienojamības un tehnoloģiju vajadzības.",
+    lt: "Siūlome platų specializuotų techninių paslaugų spektrą, kad patenkintume visus jūsų ryšių ir technologijų poreikius.",
+    el: "Προσφέρουμε ένα ευρύ φάσμα εξειδικευμένων τεχνικών υπηρεσιών για να καλύψουμε όλες τις ανάγκες σας σε συνδεσιμότητα και τεχνολογία.",
+    mt: "Noffru firxa wiesgħa ta' servizzi tekniċi speċjalizzati biex nilħqu l-ħtiġijiet kollha tiegħek ta' konnettività u teknoloġija.",
+    ga: "Cuirimid réimse leathan seirbhísí teicniúla speisialaithe ar fáil chun freastal ar do riachtanais nascachta agus teicneolaíochta go léir.",
+    cy: "Rydym yn cynnig ystod eang o wasanaethau technegol arbenigol i ddiwallu eich holl anghenion cysylltedd a thechnoleg.",
+    eu: "Zerbitzu tekniko espezializatu aukera zabala eskaintzen dugu zure konektibitate eta teknologia behar guztiak betetzeko.",
+    ca: "Oferim una àmplia gamma de serveis tècnics especialitzats per satisfer totes les teves necessitats de connectivitat i tecnologia.",
+    gl: "Ofrecemos unha ampla gama de servizos técnicos especializados para satisfacer todas as túas necesidades de conectividade e tecnoloxía.",
+    tr: "Tüm bağlantı ve teknoloji ihtiyaçlarınızı karşılamak için geniş bir uzman teknik hizmet yelpazesi sunuyoruz.",
+    ar: "نقدم مجموعة واسعة من الخدمات التقنية المتخصصة لتلبية جميع احتياجاتك في الاتصال والتكنولوجيا.",
+    ja: "お客様のすべての接続性と技術ニーズを満たすため、幅広い専門技術サービスを提供しています。"
+  },
+  // Individual Services
+  "service1.title": {
+    es: "Reparación de Fibra Óptica",
+    en: "Fiber Optic Repair",
+    ru: "Ремонт оптоволокна",
+    de: "Glasfaser-Reparatur",
+    uk: "Ремонт оптоволокна",
+    it: "Riparazione Fibra Ottica",
+    zh: "光纤维修",
+    fr: "Réparation de Fibre Optique",
+    pt: "Reparação de Fibra Óptica",
+    nl: "Glasvezel Reparatie",
+    sv: "Fiberoptisk Reparation",
+    da: "Fiberoptisk Reparation",
+    fi: "Valokuitu Korjaus",
+    no: "Fiberoptisk Reparasjon",
+    is: "Ljósleiðari Viðgerð",
+    pl: "Naprawa Światłowodów",
+    cs: "Oprava optických vláken",
+    sk: "Oprava optických vlákien",
+    hu: "Optikai szál javítás",
+    ro: "Reparare Fibră Optică",
+    bg: "Ремонт на оптични влакна",
+    hr: "Popravak optičkih vlakana",
+    sl: "Popravilo optičnih vlaken",
+    rs: "Поправка оптичких влакана",
+    mk: "Поправка на оптички влакна",
+    et: "Optilise kiudude parandus",
+    lv: "Optisko šķiedru remonts",
+    lt: "Optinio pluošto remontas",
+    el: "Επισκευή Οπτικών Ινών",
+    mt: "Tiswija tal-Fibra Ottika",
+    ga: "Deisiúchán Snáthaide Optúla",
+    cy: "Atgyweirio Ffibr Optig",
+    eu: "Fibra optikoko konponketa",
+    ca: "Reparació de Fibra Òptica",
+    gl: "Reparación de Fibra Óptica",
+    tr: "Fiber Optik Onarım",
+    ar: "إصلاح الألياف البصرية",
+    ja: "光ファイバー修理"
+  },
+  "service1.desc": {
+    es: "Diagnóstico y reparación profesional de problemas en líneas de fibra óptica existentes.",
+    en: "Professional diagnosis and repair of problems in existing fiber optic lines.",
+    ru: "Профессиональная диагностика и ремонт проблем в существующих линиях оптоволокна.",
+    de: "Professionelle Diagnose und Reparatur von Problemen in bestehenden Glasfaserleitungen.",
+    uk: "Професійна діагностика та ремонт проблем у існуючих лініях оптоволокна.",
+    it: "Diagnosi professionale e riparazione di problemi nelle linee di fibra ottica esistenti.",
+    zh: "对现有光纤线路问题进行专业诊断和维修。",
+    fr: "Diagnostic professionnel et réparation des problèmes dans les lignes de fibre optique existantes.",
+    pt: "Diagnóstico profissional e reparação de problemas em linhas de fibra óptica existentes.",
+    nl: "Professionele diagnose en reparatie van problemen in bestaande glasvezellijnen.",
+    sv: "Professionell diagnos och reparation av problem i befintliga fiberoptiska linjer.",
+    da: "Professionel diagnose og reparation af problemer i eksisterende fiberoptiske linjer.",
+    fi: "Ammattimainen diagnoosi ja korjaus ongelmista olemassa olevissa valokuitulinjoisssa.",
+    no: "Profesjonell diagnose og reparasjon av problemer i eksisterende fiberoptiske linjer.",
+    is: "Fagleg greining og viðgerð á vandamálum í núverandi ljósleiðaralínum.",
+    pl: "Profesjonalna diagnostyka i naprawa problemów w istniejących liniach światłowodowych.",
+    cs: "Profesionální diagnostika a oprava problémů v existujících optických linkách.",
+    sk: "Profesionálna diagnostika a oprava problémov v existujúcich optických linkách.",
+    hu: "Szakmai diagnosztika és javítás a meglévő optikai szálvezetékek problémáinál.",
+    ro: "Diagnostic profesional și repararea problemelor în liniile de fibră optică existente.",
+    bg: "Професионална диагностика и ремонт на проблеми в съществуващи оптични линии.",
+    hr: "Profesionalna dijagnoza i popravak problema u postojećim optičkim linijama.",
+    sl: "Profesionalna diagnoza in popravilo težav v obstoječih optičnih vodih.",
+    rs: "Професионална дијагноза и поправка проблема у постојећим оптичким линијама.",
+    mk: "Професионална дијагноза и поправка на проблеми во постоечките оптички линии.",
+    et: "Professionaalne diagnoos ja parandus olemasolevate optiliste liinide probleemidele.",
+    lv: "Profesionāla diagnostika un remonts esošo optisko līniju problēmām.",
+    lt: "Profesionalus diagnostika ir esamų optinių linijų problemų sprendimas.",
+    el: "Επαγγελματική διάγνωση και επισκευή προβλημάτων σε υπάρχουσες οπτικές γραμμές.",
+    mt: "Dijanjosi professjonali u tiswija ta' problemi fil-linji tal-fibra ottika eżistenti.",
+    ga: "Diagnóis ghairmiúil agus deisiúchán fadhbanna i línte snáthaide optúla atá ann cheana.",
+    cy: "Diagnosis proffesiynol ac atgyweirio problemau mewn llinellau ffibr optig presennol.",
+    eu: "Lehendik dauden fibra optikoko lerroen arazoen diagnostiko eta konponketa profesionala.",
+    ca: "Diagnòstic professional i reparació de problemes en línies de fibra òptica existents.",
+    gl: "Diagnóstico profesional e reparación de problemas en liñas de fibra óptica existentes.",
+    tr: "Mevcut fiber optik hatlardaki sorunların profesyonel teşhisi ve onarımı.",
+    ar: "التشخيص المهني وإصلاح المشاكل في خطوط الألياف البصرية الموجودة.",
+    ja: "既存の光ファイバー回線の問題の専門的な診断と修理。"
+  },
+  "service2.title": {
+    es: "Mantenimiento de Fibra",
+    en: "Fiber Maintenance",
+    ru: "Обслуживание оптоволокна",
+    de: "Glasfaser-Wartung",
+    uk: "Обслуговування оптоволокна",
+    it: "Manutenzione Fibra",
+    zh: "光纤维护",
+    fr: "Maintenance de Fibre",
+    pt: "Manutenção de Fibra",
+    nl: "Glasvezel Onderhoud",
+    sv: "Fiber Underhåll",
+    da: "Fiber Vedligeholdelse",
+    fi: "Valokuitu Huolto",
+    no: "Fiber Vedlikehold",
+    is: "Ljósleiðari Viðhald",
+    pl: "Konserwacja Światłowodów",
+    cs: "Údržba optických vláken",
+    sk: "Údržba optických vlákien",
+    hu: "Optikai szál karbantartás",
+    ro: "Întreținere Fibră",
+    bg: "Поддръжка на влакна",
+    hr: "Održavanje vlakana",
+    sl: "Vzdrževanje vlaken",
+    rs: "Одржавање влакана",
+    mk: "Одржување на влакна",
+    et: "Kiudude hooldus",
+    lv: "Šķiedru apkope",
+    lt: "Pluošto priežiūra",
+    el: "Συντήρηση Ινών",
+    mt: "Manutenzjoni tal-Fibra",
+    ga: "Cothabháil Snáthaide",
+    cy: "Cynnal a Chadw Ffibr",
+    eu: "Fibraren mantenua",
+    ca: "Manteniment de Fibra",
+    gl: "Mantemento de Fibra",
+    tr: "Fiber Bakım",
+    ar: "صيانة الألياف",
+    ja: "ファイバーメンテナンス"
+  },
+  "service2.desc": {
+    es: "Mantenimiento preventivo y correctivo de instalaciones de fibra óptica.",
+    en: "Preventive and corrective maintenance of fiber optic installations.",
+    ru: "Профилактическое и корректирующее обслуживание установок оптоволокна.",
+    de: "Vorbeugende und korrigierende Wartung von Glasfaser-Installationen.",
+    uk: "Профілактичне та коригувальне обслуговування установок оптоволокна.",
+    it: "Manutenzione preventiva e correttiva di installazioni di fibra ottica.",
+    zh: "光纤安装的预防性和纠正性维护。",
+    fr: "Maintenance préventive et corrective des installations de fibre optique.",
+    pt: "Manutenção preventiva e corretiva de instalações de fibra óptica.",
+    nl: "Preventief en correctief onderhoud van glasvezel installaties.",
+    sv: "Förebyggande och korrigerande underhåll av fiberoptiska installationer.",
+    da: "Forebyggende og korrigerende vedligeholdelse af fiberoptiske installationer.",
+    fi: "Ennaltaehkäisevä ja korjaava huolto valokuituasennuksille.",
+    no: "Forebyggende og korrigerende vedlikehold av fiberoptiske installasjoner.",
+    is: "Fyrirbyggjandi og leiðréttandi viðhald ljósleiðarauppsetningar.",
+    pl: "Konserwacja zapobiegawcza i naprawcza instalacji światłowodowych.",
+    cs: "Preventivní a nápravná údržba optických instalací.",
+    sk: "Preventívna a nápravná údržba optických inštalácií.",
+    hu: "Megelőző és javító karbantartás optikai szál telepítéseknél.",
+    ro: "Întreținere preventivă și corectivă a instalațiilor de fibră optică.",
+    bg: "Превантивна и коригираща поддръжка на инсталации с оптични влакна.",
+    hr: "Preventivno i korektivno održavanje instalacija optičkih vlakana.",
+    sl: "Preventivno in korektivno vzdrževanje optičnih namestitev.",
+    rs: "Превентивно и корективно одржавање инсталација оптичких влакана.",
+    mk: "Превентивно и корективно одржување на инсталации со оптички влакна.",
+    et: "Ennetav ja parandav hooldus optiliste kiudude paigalduste jaoks.",
+    lv: "Profilaktiska un korektīva optisko šķiedru instalāciju apkope.",
+    lt: "Prevencinė ir koreguojamoji optinio pluošto įrengimų priežiūra.",
+    el: "Προληπτική και διορθωτική συντήρηση εγκαταστάσεων οπτικών ινών.",
+    mt: "Manutenzjoni preventiva u korruttiva ta' installazzjonijiet tal-fibra ottika.",
+    ga: "Cothabháil choisctheach agus cheartaitheach ar shuiteálacha snáthaide optúla.",
+    cy: "Cynnal a chadw ataliol a chywiriadol ar osodiadau ffibr optig.",
+    eu: "Fibra optikoko instalazioen mantentze prebentibo eta zuzentzailea.",
+    ca: "Manteniment preventiu i correctiu d'instal·lacions de fibra òptica.",
+    gl: "Mantemento preventivo e correctivo de instalacións de fibra óptica.",
+    tr: "Fiber optik kurulumların önleyici ve düzeltici bakımı.",
+    ar: "الصيانة الوقائية والتصحيحية لتركيبات الألياف البصرية.",
+    ja: "光ファイバー設備の予防的および是正的メンテナンス。"
+  },
+  "service3.title": {
+    es: "Instalación de Cámaras",
+    en: "Camera Installation",
+    ru: "Установка камер",
+    de: "Kamera-Installation",
+    uk: "Встановлення камер",
+    it: "Installazione Telecamere",
+    zh: "摄像头安装",
+    fr: "Installation de Caméras",
+    pt: "Instalação de Câmeras",
+    nl: "Camera Installatie",
+    sv: "Kamera Installation",
+    da: "Kamera Installation",
+    fi: "Kamera Asennus",
+    no: "Kamera Installasjon",
+    is: "Myndavéla Uppsetning",
+    pl: "Instalacja Kamer",
+    cs: "Instalace kamer",
+    sk: "Inštalácia kamier",
+    hu: "Kamera telepítés",
+    ro: "Instalare Camere",
+    bg: "Инсталиране на камери",
+    hr: "Instalacija kamera",
+    sl: "Namestitev kamer",
+    rs: "Инсталација камера",
+    mk: "Инсталација на камери",
+    et: "Kaamerate paigaldus",
+    lv: "Kameru uzstādīšana",
+    lt: "Kamerų įrengimas",
+    el: "Εγκατάσταση Καμερών",
+    mt: "Installazzjoni ta' Kameras",
+    ga: "Suiteáil Ceamaraí",
+    cy: "Gosod Camerâu",
+    eu: "Kameraren instalazioa",
+    ca: "Instal·lació de Càmeres",
+    gl: "Instalación de Cámaras",
+    tr: "Kamera Kurulumu",
+    ar: "تركيب الكاميرات",
+    ja: "カメラ設置"
+  },
+  "service3.desc": {
+    es: "Sistemas de videovigilancia profesional para seguridad residencial y comercial.",
+    en: "Professional video surveillance systems for residential and commercial security.",
+    ru: "Профессиональные системы видеонаблюдения для жилой и коммерческой безопасности.",
+    de: "Professionelle Videoüberwachungssysteme für Wohn- und Gewerbeschutz.",
+    uk: "Професійні системи відеоспостереження для житлової та комерційної безпеки.",
+    it: "Sistemi di videosorveglianza professionale per sicurezza residenziale e commerciale.",
+    zh: "用于住宅和商业安全的专业视频监控系统。",
+    fr: "Systèmes de vidéosurveillance professionnels pour la sécurité résidentielle et commerciale.",
+    pt: "Sistemas de videovigilância profissional para segurança residencial e comercial.",
+    nl: "Professionele videobewakingssystemen voor residentiële en commerciële beveiliging.",
+    sv: "Professionella videoövervakningssystem för bostads- och kommersiell säkerhet.",
+    da: "Professionelle videoovervågningssystemer til bolig- og kommerciel sikkerhed.",
+    fi: "Ammattimaiset videovalvontajärjestelmät asuin- ja kaupalliseen turvallisuuteen.",
+    no: "Profesjonelle videoovervåkingssystemer for bolig- og kommersiell sikkerhet.",
+    is: "Fagleg myndbandseftirlit fyrir íbúðar- og viðskiptaöryggi.",
+    pl: "Profesjonalne systemy nadzoru wideo dla bezpieczeństwa mieszkaniowego i komercyjnego.",
+    cs: "Profesionální systémy videodohledu pro rezidenční a komerční bezpečnost.",
+    sk: "Profesionálne systémy videodohľadu pre rezidenčnú a komerčnú bezpečnosť.",
+    hu: "Professzionális videomegfigyelő rendszerek lakóépületek és kereskedelmi biztonsághoz.",
+    ro: "Sisteme profesionale de supraveghere video pentru securitate rezidențială și comercială.",
+    bg: "Професионални системи за видеонаблюдение за жилищна и търговска сигурност.",
+    hr: "Profesionalni sustavi video nadzora za stambenu i komercijalnu sigurnost.",
+    sl: "Profesionalni sistemi video nadzora za stanovanjsko in komercialno varnost.",
+    rs: "Професионални системи видео надзора за стамбену и комерцијалну безбедност.",
+    mk: "Професионални системи за видео надзор за станбена и комерцијална безбедност.",
+    et: "Professionaalsed videovalve süsteemid elamute ja äri turvalisuseks.",
+    lv: "Profesionālas video uzraudzības sistēmas dzīvojamo un komerciālo objektu drošībai.",
+    lt: "Profesionalios vaizdo stebėjimo sistemos gyvenamųjų ir komercinių objektų saugumui.",
+    el: "Επαγγελματικά συστήματα βιντεοεπιτήρησης για οικιστική και εμπορική ασφάλεια.",
+    mt: "Sistemi professjonali ta' sorveljanza bil-video għas-sigurtà residenzjali u kummerċjali.",
+    ga: "Córais ghairmiúla faireacháin físe do shlándáil chónaithe agus tráchtála.",
+    cy: "Systemau gwyliadwriaeth fideo proffesiynol ar gyfer diogelwch preswyl a masnachol.",
+    eu: "Etxebizitza eta merkataritza segurtasunerako bideo zaintza sistema profesionalak.",
+    ca: "Sistemes de videovigilància professional per a seguretat residencial i comercial.",
+    gl: "Sistemas de videovigilancia profesional para seguridade residencial e comercial.",
+    tr: "Konut ve ticari güvenlik için profesyonel video gözetleme sistemleri.",
+    ar: "أنظمة مراقبة فيديو احترافية للأمان السكني والتجاري.",
+    ja: "住宅および商業セキュリティ用の専門ビデオ監視システム。"
+  },
+  "service4.title": {
+    es: "Equipos de Video",
+    en: "Video Equipment",
+    ru: "Видеооборудование",
+    de: "Video-Ausrüstung",
+    uk: "Відеообладнання",
+    it: "Attrezzature Video",
+    zh: "视频设备",
+    fr: "Équipement Vidéo",
+    pt: "Equipamento de Vídeo",
+    nl: "Video Apparatuur",
+    sv: "Video Utrustning",
+    da: "Video Udstyr",
+    fi: "Video Laitteet",
+    no: "Video Utstyr",
+    is: "Myndbandsútbúnaður",
+    pl: "Sprzęt Wideo",
+    cs: "Video vybavení",
+    sk: "Video vybavenie",
+    hu: "Video berendezések",
+    ro: "Echipamente Video",
+    bg: "Видео оборудване",
+    hr: "Video oprema",
+    sl: "Video oprema",
+    rs: "Видео опрема",
+    mk: "Видео опрема",
+    et: "Video seadmed",
+    lv: "Video aprīkojums",
+    lt: "Video įranga",
+    el: "Εξοπλισμός Βίντεο",
+    mt: "Tagħmir tal-Video",
+    ga: "Trealamh Físe",
+    cy: "Offer Fideo",
+    eu: "Bideo ekipamendua",
+    ca: "Equipament de Vídeo",
+    gl: "Equipamento de Vídeo",
+    tr: "Video Ekipmanı",
+    ar: "معدات الفيديو",
+    ja: "ビデオ機器"
+  },
+  "service4.desc": {
+    es: "Instalación y configuración de equipos de video, decodificadores y sistemas multimedia.",
+    en: "Installation and configuration of video equipment, decoders and multimedia systems.",
+    ru: "Установка и настройка видеооборудования, декодеров и мультимедийных систем.",
+    de: "Installation und Konfiguration von Videogeräten, Decodern und Multimedia-Systemen.",
+    uk: "Встановлення та налаштування відеообладнання, декодерів та мультимедійних систем.",
+    it: "Installazione e configurazione di attrezzature video, decoder e sistemi multimediali.",
+    zh: "视频设备、解码器和多媒体系统的安装和配置。",
+    fr: "Installation et configuration d'équipements vidéo, décodeurs et systèmes multimédias.",
+    pt: "Instalação e configuração de equipamentos de vídeo, descodificadores e sistemas multimédia.",
+    nl: "Installatie en configuratie van videoapparatuur, decoders en multimedia systemen.",
+    sv: "Installation och konfiguration av videoutrustning, dekodrar och multimediasystem.",
+    da: "Installation og konfiguration af videoudstyr, dekodere og multimediesystemer.",
+    fi: "Videolaitteiden, dekoodereiden ja multimediajärjestelmien asennus ja konfigurointi.",
+    no: "Installasjon og konfigurasjon av videoutstyr, dekodere og multimediasystemer.",
+    is: "Uppsetning og stillingar myndbandsútbúnaðar, afkóðara og margmiðlunarkerfa.",
+    pl: "Instalacja i konfiguracja sprzętu wideo, dekoderów i systemów multimedialnych.",
+    cs: "Instalace a konfigurace video vybavení, dekodérů a multimediálních systémů.",
+    sk: "Inštalácia a konfigurácia video vybavenia, dekodérov a multimediálnych systémov.",
+    hu: "Video berendezések, dekóderek és multimédia rendszerek telepítése és konfigurálása.",
+    ro: "Instalarea și configurarea echipamentelor video, decodoare și sisteme multimedia.",
+    bg: "Инсталиране и конфигуриране на видео оборудване, декодери и мултимедийни системи.",
+    hr: "Instalacija i konfiguracija video opreme, dekodera i multimedijskih sustava.",
+    sl: "Namestitev in konfiguracija video opreme, dekodirnikov in multimedijskih sistemov.",
+    rs: "Инсталација и конфигурација видео опреме, декодера и мултимедијалних система.",
+    mk: "Инсталација и конфигурација на видео опрема, декодери и мултимедијални системи.",
+    et: "Video seadmete, dekoodrite ja multimeedia süsteemide paigaldus ja seadistamine.",
+    lv: "Video aprīkojuma, dekoderu un multivides sistēmu uzstādīšana un konfigurēšana.",
+    lt: "Video įrangos, dekodavimo įrenginių ir multimedijos sistemų įrengimas ir konfigūravimas.",
+    el: "Εγκατάσταση και διαμόρφωση εξοπλισμού βίντεο, αποκωδικοποιητών και συστημάτων πολυμέσων.",
+    mt: "Installazzjoni u konfigurazzjoni ta' tagħmir tal-video, dekoders u sistemi multimidja.",
+    ga: "Suiteáil agus cumraíocht trealaimh físe, díchódóirí agus córais ilmheán.",
+    cy: "Gosod a chyflunio offer fideo, datgodwyr a systemau amlgyfrwng.",
+    eu: "Bideo ekipamenduen, deskodigaileen eta multimedia sistemen instalazioa eta konfigurazioa.",
+    ca: "Instal·lació i configuració d'equipament de vídeo, descodificadors i sistemes multimèdia.",
+    gl: "Instalación e configuración de equipamento de vídeo, descodificadores e sistemas multimedia.",
+    tr: "Video ekipmanı, kod çözücüler ve multimedya sistemlerinin kurulumu ve yapılandırması.",
+    ar: "تركيب وتكوين معدات الفيديو وأجهزة فك التشفير والأنظمة متعددة الوسائط.",
+    ja: "ビデオ機器、デコーダー、マルチメディアシステムの設置と設定。"
+  },
+  "service5.title": {
+    es: "Configuración de Impresoras",
+    en: "Printer Configuration",
+    ru: "Настройка принтеров",
+    de: "Drucker-Konfiguration",
+    uk: "Налаштування принтерів",
+    it: "Configurazione Stampanti",
+    zh: "打印机配置",
+    fr: "Configuration d'Imprimantes",
+    pt: "Configuração de Impressoras",
+    nl: "Printer Configuratie",
+    sv: "Skrivare Konfiguration",
+    da: "Printer Konfiguration",
+    fi: "Tulostin Konfigurointi",
+    no: "Skriver Konfigurasjon",
+    is: "Prentara Stillingar",
+    pl: "Konfiguracja Drukarek",
+    cs: "Konfigurace tiskáren",
+    sk: "Konfigurácia tlačiarní",
+    hu: "Nyomtató konfiguráció",
+    ro: "Configurare Imprimante",
+    bg: "Конфигуриране на принтери",
+    hr: "Konfiguracija pisača",
+    sl: "Konfiguracija tiskalnikov",
+    rs: "Конфигурација штампача",
+    mk: "Конфигурација на печатачи",
+    et: "Printerite seadistamine",
+    lv: "Printeru konfigurēšana",
+    lt: "Spausdintuvų konfigūravimas",
+    el: "Διαμόρφωση Εκτυπωτών",
+    mt: "Konfigurazzjoni ta' Printers",
+    ga: "Cumraíocht Printéirí",
+    cy: "Cyflunio Argraffyddion",
+    eu: "Inprimagailuen konfigurazioa",
+    ca: "Configuració d'Impressores",
+    gl: "Configuración de Impresoras",
+    tr: "Yazıcı Yapılandırması",
+    ar: "تكوين الطابعات",
+    ja: "プリンター設定"
+  },
+  "service5.desc": {
+    es: "Instalación y configuración de impresoras en red para oficinas y hogares.",
+    en: "Installation and configuration of network printers for offices and homes.",
+    ru: "Установка и настройка сетевых принтеров для офисов и домов.",
+    de: "Installation und Konfiguration von Netzwerkdruckern für Büros und Zuhause.",
+    uk: "Встановлення та налаштування мережевих принтерів для офісів та будинків.",
+    it: "Installazione e configurazione di stampanti di rete per uffici e case.",
+    zh: "为办公室和家庭安装和配置网络打印机。",
+    fr: "Installation et configuration d'imprimantes réseau pour bureaux et domiciles.",
+    pt: "Instalação e configuração de impressoras de rede para escritórios e casas.",
+    nl: "Installatie en configuratie van netwerkprinters voor kantoren en huizen.",
+    sv: "Installation och konfiguration av nätverksskrivare för kontor och hem.",
+    da: "Installation og konfiguration af netværksprintere til kontorer og hjem.",
+    fi: "Verkkotulosttimien asennus ja konfigurointi toimistoihin ja koteihin.",
+    no: "Installasjon og konfigurasjon av nettverksskrivere for kontorer og hjem.",
+    is: "Uppsetning og stillingar netprentara fyrir skrifstofur og heimili.",
+    pl: "Instalacja i konfiguracja drukarek sieciowych dla biur i domów.",
+    cs: "Instalace a konfigurace síťových tiskáren pro kanceláře a domovy.",
+    sk: "Inštalácia a konfigurácia sieťových tlačiarní pre kancelárie a domovy.",
+    hu: "Hálózati nyomtatók telepítése és konfigurálása irodák és otthonok számára.",
+    ro: "Instalarea și configurarea imprimantelor de rețea pentru birouri și case.",
+    bg: "Инсталиране и конфигуриране на мрежови принтери за офиси и домове.",
+    hr: "Instalacija i konfiguracija mrežnih pisača za urede i domove.",
+    sl: "Namestitev in konfiguracija omrežnih tiskalnikov za pisarne in domove.",
+    rs: "Инсталација и конфигурација мрежних штампача за канцеларије и домове.",
+    mk: "Инсталација и конфигурација на мрежни печатачи за канцеларии и домови.",
+    et: "Võrguprinterite paigaldus ja seadistamine kontorite ja kodude jaoks.",
+    lv: "Tīkla printeru uzstādīšana un konfigurēšana birojiem un mājām.",
+    lt: "Tinklo spausdintuvų įrengimas ir konfigūravimas biurams ir namams.",
+    el: "Εγκατάσταση και διαμόρφωση εκτυπωτών δικτύου για γραφεία και σπίτια.",
+    mt: "Installazzjoni u konfigurazzjoni ta' printers tan-netwerk għall-uffiċċji u d-djar.",
+    ga: "Suiteáil agus cumraíocht printéirí líonra d'oifigí agus tithe.",
+    cy: "Gosod a chyflunio argraffyddion rhwydwaith ar gyfer swyddfeydd a chartrefi.",
+    eu: "Sare inprimagailuen instalazioa eta konfigurazioa bulegoak eta etxeetarako.",
+    ca: "Instal·lació i configuració d'impressores de xarxa per a oficines i llars.",
+    gl: "Instalación e configuración de impresoras de rede para oficinas e fogares.",
+    tr: "Ofisler ve evler için ağ yazıcılarının kurulumu ve yapılandırması.",
+    ar: "تركيب وتكوين طابعات الشبكة للمكاتب والمنازل.",
+    ja: "オフィスや家庭向けのネットワークプリンターの設置と設定。"
+  },
+  "service6.title": {
+    es: "Puntos de Red",
+    en: "Network Points",
+    ru: "Сетевые точки",
+    de: "Netzwerkpunkte",
+    uk: "Мережеві точки",
+    it: "Punti di Rete",
+    zh: "网络点",
+    fr: "Points Réseau",
+    pt: "Pontos de Rede",
+    nl: "Netwerkpunten",
+    sv: "Nätverkspunkter",
+    da: "Netværkspunkter",
+    fi: "Verkkopisteet",
+    no: "Nettverkspunkter",
+    is: "Netpunktar",
+    pl: "Punkty Sieciowe",
+    cs: "Síťové body",
+    sk: "Sieťové body",
+    hu: "Hálózati pontok",
+    ro: "Puncte de Rețea",
+    bg: "Мрежови точки",
+    hr: "Mrežne točke",
+    sl: "Omrežne točke",
+    rs: "Мрежне тачке",
+    mk: "Мрежни точки",
+    et: "Võrgupunktid",
+    lv: "Tīkla punkti",
+    lt: "Tinklo taškai",
+    el: "Σημεία Δικτύου",
+    mt: "Punti tan-Netwerk",
+    ga: "Pointí Líonra",
+    cy: "Pwyntiau Rhwydwaith",
+    eu: "Sare puntuak",
+    ca: "Punts de Xarxa",
+    gl: "Puntos de Rede",
+    tr: "Ağ Noktaları",
+    ar: "نقاط الشبكة",
+    ja: "ネットワークポイント"
+  },
+  "service6.desc": {
+    es: "Instalación de puntos de red ethernet y configuración de redes locales.",
+    en: "Installation of ethernet network points and local network configuration.",
+    ru: "Установка точек ethernet сети и настройка локальных сетей.",
+    de: "Installation von Ethernet-Netzwerkpunkten und Konfiguration lokaler Netzwerke.",
+    uk: "Встановлення точок ethernet мережі та налаштування локальних мереж.",
